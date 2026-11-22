@@ -77,7 +77,6 @@ Tags and reference matches are discovery aids. The analysis records which provis
 
 > A change to the price or delivery schedule requires a written amendment signed by both parties.
 
-- schedule requires · unlocated · No indexed candidate
 ### 13. negotiation.txt · document metadata
 
 `p-24254e4e13a5a2b1d7028e6e` · lines 1–2

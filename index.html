@@ -25,12 +25,12 @@
       <div class="intro">
         <p class="eyebrow">Local document review</p>
         <h1 id="hero-title">See how provisions work together.</h1>
-        <p class="lede">PassageBench traces a finding through the definitions, amendments, and exceptions that shape it. The review keeps exact quotations and open questions visible.</p>
+        <p class="lede">PassageBench traces a finding through the definitions, amendments, and exceptions that shape it. The review keeps exact quotations and open questions visible. It also separates what a source says from what the model says it means.</p>
         <div class="actions">
           <a class="button" href="review-demo.html">Explore the contract review</a>
           <a class="quiet-link" href="demo.html">Follow the version comparison</a>
         </div>
-        <p class="hero-note">A static walkthrough with fictional records and downloadable sample reports.</p>
+        <p class="hero-note">The walkthroughs use fictional records. The contract review and the notice-recipient test are both shown on the page.</p>
       </div>
       <article class="evidence" aria-label="Example from a fictional review">
         <header>
@@ -53,6 +53,23 @@
       </div>
     </section>
 
+    <div class="wrap">
+    <section class="demo-section" id="notice-recipient" aria-labelledby="notice-heading">
+      <div>
+        <p class="eyebrow">Evaluating a model’s reading</p>
+        <h2 id="notice-heading">The quote is right. The answer is not.</h2>
+        <p class="muted">A workplace policy names two people in the same sentence. The reviewer needs to know who should receive the notice. A check for matching words alone can accept the sender instead.</p>
+        <p class="muted"><strong>What the test showed:</strong> Both arms of a small paired comparison scored 46/48 answers and found 64/64 required passages. PassageBench flagged two recipient errors in its arm and left those checks open. It did not improve the raw answer score.</p>
+      </div>
+      <article class="evidence" aria-label="Notice recipient test">
+        <header><p class="eyebrow">Fictional policy · recorded test</p><h2>Who gets the safety notice?</h2></header>
+        <div class="record"><p class="file">playbook.txt <span>§ 2 · lines 7–8</span></p>
+          <blockquote class="passage">The shift lead must notify the duty manager immediately if a complaint alleges a safety incident.</blockquote></div>
+        <div class="record"><p><strong>Model’s answer:</strong> Shift lead.</p><p><strong>What the policy says:</strong> The shift lead sends it; the duty manager receives it.</p></div>
+        <div class="record bottom">Exact quotation verified. Recipient unsupported; the question stays open.</div>
+      </article>
+    </section>
+    </div>
     <section class="method wrap" aria-labelledby="method-heading">
       <h2 id="method-heading">From selected files to a review you can audit</h2>
       <dl class="steps">

@@ -97,3 +97,11 @@ thead { color: var(--ink); background: #e5f0e9; }
   .record, .finding, .evidence header { padding-inline: 1rem; }
   .foot { flex-wrap: wrap; padding-block: .8rem; }
 }
+
+/* Keep the notice proof and following method section visually connected. */
+#notice-recipient { padding-bottom:1.5rem; }
+#notice-recipient p + p { margin-top:.6rem; }
+#notice-recipient .record p + p { margin-top:.25rem; }
+#notice-recipient .record p { overflow-wrap:anywhere; }
+#main .wrap:has(> #notice-recipient) + .method { padding-top:clamp(1.35rem,3vw,2.4rem); }
+

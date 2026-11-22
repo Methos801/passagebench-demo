@@ -174,6 +174,5 @@ The draft uses a different amount and trigger. Its status prevents using it as o
 - negotiation.txt · draft · complete · Document identifies its supplied status as discussion draft
 - price-amendment.txt · governing · complete · Document identifies its supplied status as executed
 - **Reference needs review** · agreement.md · schedule B · unlocated
-- **Reference needs review** · agreement.md · schedule requires · unlocated
 
 Use the provision map, saved proposal and review JSON to resume or recheck this work.
