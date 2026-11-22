@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="See PassageBench reconcile agreement terms, an amendment, and a missing schedule in a fictional contract.">
+  <meta name="theme-color" content="#143338">
+  <title>Contract review demo · PassageBench</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead"><div class="bar wrap">
+    <a class="wordmark" href="./"><span class="mark" aria-hidden="true">PB</span>PassageBench</a>
+    <nav aria-label="Main navigation">
+      <a href="./">Overview</a><a href="review-demo.html" aria-current="page">Contract review</a>
+      <a href="demo.html">Version comparison</a>
+    </nav>
+  </div></header>
+  <main id="main" class="wrap demo" tabindex="-1">
+    <section class="demo-intro">
+      <p class="eyebrow">Fictional contract review</p>
+      <h1>An amended price and the same payment trigger.</h1>
+      <p class="lede">The review follows the customer's payment question through the agreement, an executed amendment, an unapproved pricing proposal, and a missing acceptance schedule.</p>
+      <div class="actions">
+        <a class="button" href="sample/contract-review.md" download>Download the full review</a>
+        <a class="subtle-link" href="sample/contract-provision-map.md" download>Download provision map</a>
+      </div>
+    </section>
+    <section class="demo-section" aria-labelledby="payment">
+      <div>
+        <p class="eyebrow">Integrated finding</p>
+        <h2 id="payment">The price changes to $9,500. The timing stays tied to Acceptance.</h2>
+        <p class="muted">The amendment changes the amount and preserves the other terms. The payment clause supplies the 30-day period, and the definition supplies the event that starts it.</p>
+      </div>
+      <div class="evidence">
+        <div class="record">
+          <p class="file">price-amendment.txt <span>§ 1 · lines 5–6</span></p>
+          <blockquote class="passage">This amendment replaces the price in Section 2 of the Pilot Agreement with $9,500. All other terms of the Pilot Agreement remain in effect.</blockquote>
+        </div>
+        <div class="record">
+          <p class="file">agreement.md <span>§ 2 · line 12</span></p>
+          <blockquote class="passage">The Customer must pay $8,000 within 30 calendar days after Acceptance.</blockquote>
+        </div>
+        <div class="record">
+          <p class="file">agreement.md <span>§ 1 · line 8</span></p>
+          <blockquote class="passage">“Acceptance” means written confirmation by the Customer after testing.</blockquote>
+        </div>
+      </div>
+    </section>
+    <section class="demo-section" aria-labelledby="holds">
+      <div>
+        <p class="eyebrow">Open evidence</p>
+        <h2 id="holds">The tests and reviewers still need confirmation.</h2>
+        <p class="muted">The cited provision tells the reviewer where to look. Obtain the executed schedule before treating the test requirements as established.</p>
+      </div>
+      <div class="evidence">
+        <div class="record">
+          <p class="file">agreement.md <span>§ 2 · line 13</span></p>
+          <blockquote class="passage">Schedule B lists the acceptance tests and responsible reviewers.</blockquote>
+          <p class="tag amber">Schedule B missing</p>
+        </div>
+      </div>
+    </section>
+    <section class="run" aria-labelledby="comparison-example">
+      <div>
+        <h2 id="comparison-example">See the version and attribution stress tests</h2>
+        <p class="muted">The Cedar Relay and Cedar Quay examples cover a misleading filename, a missing appendix, similar instruments, and an unsupported measurement.</p>
+      </div>
+      <a class="button" href="demo.html">Open the comparison demos</a>
+    </section>
+  </main>
+  <footer class="foot wrap">
+    <span>PassageBench</span><a href="index.html">Workbench overview</a>
+  </footer>
+</body>
+</html>

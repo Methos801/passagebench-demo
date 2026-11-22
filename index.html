@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review contracts, deeds, governing documents and procedures. Trace how clauses work together and verify the source evidence.">
+  <meta name="theme-color" content="#143338">
+  <title>PassageBench · Document review with a source trail</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead"><div class="bar wrap">
+    <a class="wordmark" href="./"><span class="mark" aria-hidden="true">PB</span>PassageBench</a>
+    <nav aria-label="Main navigation">
+      <a href="./" aria-current="page">Overview</a>
+      <a href="review-demo.html">Contract review</a>
+      <a href="demo.html">Version comparison</a>
+    </nav>
+  </div></header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grid wrap">
+      <div class="intro">
+        <p class="eyebrow">Local document review</p>
+        <h1 id="hero-title">See how provisions work together.</h1>
+        <p class="lede">PassageBench traces a finding through the definitions, amendments, and exceptions that shape it. The review keeps exact quotations and open questions visible.</p>
+        <div class="actions">
+          <a class="button" href="review-demo.html">Explore the contract review</a>
+          <a class="quiet-link" href="demo.html">Follow the version comparison</a>
+        </div>
+        <p class="hero-note">A static walkthrough with fictional records and downloadable sample reports.</p>
+      </div>
+      <article class="evidence" aria-label="Example from a fictional review">
+        <header>
+          <p class="eyebrow">Fictional Willow contract</p>
+          <h2>What does the customer owe, and when?</h2>
+        </header>
+        <p class="finding">The amendment sets the price at $9,500. Payment remains due within 30 calendar days after written Acceptance.</p>
+        <div class="record">
+          <p class="file">price-amendment.txt <span>§ 1 · line 5</span></p>
+          <p class="passage">“This amendment replaces the price in Section 2 of the Pilot Agreement with <strong>$9,500.</strong>”</p>
+          <p class="tag green">Price amended</p>
+        </div>
+        <div class="record">
+          <p class="file">agreement.md <span>§ 1 · line 8</span></p>
+          <p class="passage">“Acceptance” means written confirmation by the Customer after testing.</p>
+          <p class="tag green">Payment trigger retained</p>
+        </div>
+        <div class="record bottom">Schedule B is missing. The acceptance tests remain open.</div>
+      </article>
+      </div>
+    </section>
+
+    <section class="method wrap" aria-labelledby="method-heading">
+      <h2 id="method-heading">From selected files to a review you can audit</h2>
+      <dl class="steps">
+        <div><dt>Map the provisions</dt><dd>Locate duties, rights, terms, dates, and missing or ambiguous references.</dd></div>
+        <div><dt>Read across documents</dt><dd>Trace how a condition, exception, or later amendment changes the practical result.</dd></div>
+        <div><dt>Verify and hand off</dt><dd>Read back exact citations and carry open questions into Markdown and JSON.</dd></div>
+      </dl>
+    </section>
+
+    <section class="run wrap" aria-labelledby="run-heading">
+      <div>
+        <h2 id="run-heading">Can a drawing settle the question?</h2>
+        <p class="muted">The Cedar Quay review follows similar instruments and an unadopted draft, then checks what the supplied record can establish about an alleged measurement.</p>
+      </div>
+      <a class="button" href="demo.html#stress">See the declaration audit</a>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <span>PassageBench</span><a href="LICENSE">MIT License</a>
+  </footer>
+</body>
+</html>

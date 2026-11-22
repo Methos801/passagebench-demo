@@ -1,0 +1,1344 @@
+{
+  "schema": "passagebench.review/v1",
+  "title": "Cedar Relay intake specification review",
+  "status": "review_required",
+  "findings": [
+    {
+      "id": "approved_cutoff",
+      "question": "What cutoff do the supplied Cedar Relay records identify as approved on October 4, 2026?",
+      "status": "interpretation_requires_review",
+      "reason": "A reviewer must assess applicability and effect.",
+      "verified_value": null,
+      "proposed_value": "15:30 local time",
+      "candidate": {
+        "id": "approved_cutoff",
+        "kind": "interpretation",
+        "value": "15:30 local time",
+        "reason": "Approved Revision 2 gives 15:30 in the section it replaces. Revision 1 gave 16:00 and the unapproved proposal gives 17:15.",
+        "citations": [
+          {
+            "source": "03-notes/spec.md",
+            "section": "4.2",
+            "quote": "The receiving desk accepts intake until 15:30 local time.",
+            "use": "support"
+          },
+          {
+            "source": "03-notes/spec.md",
+            "section": "7",
+            "quote": "This revision replaces Section 4.2 of Revision 1 only.",
+            "use": "support"
+          },
+          {
+            "source": "01-base/spec.md",
+            "section": "4.2",
+            "quote": "The receiving desk accepts intake until 16:00 local time.",
+            "use": "comparison"
+          },
+          {
+            "source": "04-final/spec.md",
+            "section": "4.2",
+            "quote": "The receiving desk accepts intake until 17:15 local time.",
+            "use": "comparison"
+          }
+        ]
+      },
+      "citation_checks": [
+        {
+          "submitted": {
+            "source": "03-notes/spec.md",
+            "section": "4.2",
+            "quote": "The receiving desk accepts intake until 15:30 local time.",
+            "use": "support"
+          },
+          "path_check": "exact_path",
+          "source_id": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+          "path": "03-notes/spec.md",
+          "sha256": "d9c7aa3f3f2c99f82703b756114343426e99ef9522ecbd4f310faa5cb3b4fa59",
+          "span": {
+            "section": "4.2",
+            "start_line": 8,
+            "end_line": 8,
+            "start_char": 135,
+            "end_char": 192,
+            "quote": "The receiving desk accepts intake until 15:30 local time.",
+            "section_start_line": 6
+          },
+          "outcome": "verified_text",
+          "use_check": "eligible_text"
+        },
+        {
+          "submitted": {
+            "source": "03-notes/spec.md",
+            "section": "7",
+            "quote": "This revision replaces Section 4.2 of Revision 1 only.",
+            "use": "support"
+          },
+          "path_check": "exact_path",
+          "source_id": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+          "path": "03-notes/spec.md",
+          "sha256": "d9c7aa3f3f2c99f82703b756114343426e99ef9522ecbd4f310faa5cb3b4fa59",
+          "span": {
+            "section": "7",
+            "start_line": 12,
+            "end_line": 12,
+            "start_char": 224,
+            "end_char": 278,
+            "quote": "This revision replaces Section 4.2 of Revision 1 only.",
+            "section_start_line": 10
+          },
+          "outcome": "verified_text",
+          "use_check": "eligible_text"
+        },
+        {
+          "submitted": {
+            "source": "01-base/spec.md",
+            "section": "4.2",
+            "quote": "The receiving desk accepts intake until 16:00 local time.",
+            "use": "comparison"
+          },
+          "path_check": "exact_path",
+          "source_id": "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5",
+          "path": "01-base/spec.md",
+          "sha256": "c41cfd6b2f3e18e557752676e327c9e158b5249d25abddd55ecb0515a6bd3fe3",
+          "span": {
+            "section": "4.2",
+            "start_line": 8,
+            "end_line": 8,
+            "start_char": 142,
+            "end_char": 199,
+            "quote": "The receiving desk accepts intake until 16:00 local time.",
+            "section_start_line": 6
+          },
+          "outcome": "verified_text",
+          "use_check": "comparison_only"
+        },
+        {
+          "submitted": {
+            "source": "04-final/spec.md",
+            "section": "4.2",
+            "quote": "The receiving desk accepts intake until 17:15 local time.",
+            "use": "comparison"
+          },
+          "path_check": "exact_path",
+          "source_id": "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf",
+          "path": "04-final/spec.md",
+          "sha256": "5e8d4d90e8b47f1f4ed0ce900f746f278cbb41babbcb98486c632412d67dfbb0",
+          "span": {
+            "section": "4.2",
+            "start_line": 8,
+            "end_line": 8,
+            "start_char": 154,
+            "end_char": 211,
+            "quote": "The receiving desk accepts intake until 17:15 local time.",
+            "section_start_line": 6
+          },
+          "outcome": "verified_text",
+          "use_check": "comparison_only"
+        }
+      ],
+      "passages": [
+        {
+          "source_id": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+          "path": "03-notes/spec.md",
+          "role": "governing",
+          "sha256": "d9c7aa3f3f2c99f82703b756114343426e99ef9522ecbd4f310faa5cb3b4fa59",
+          "section": "4.2",
+          "start_line": 8,
+          "end_line": 8,
+          "start_char": 135,
+          "end_char": 192,
+          "quote": "The receiving desk accepts intake until 15:30 local time.",
+          "section_start_line": 6
+        },
+        {
+          "source_id": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+          "path": "03-notes/spec.md",
+          "role": "governing",
+          "sha256": "d9c7aa3f3f2c99f82703b756114343426e99ef9522ecbd4f310faa5cb3b4fa59",
+          "section": "7",
+          "start_line": 12,
+          "end_line": 12,
+          "start_char": 224,
+          "end_char": 278,
+          "quote": "This revision replaces Section 4.2 of Revision 1 only.",
+          "section_start_line": 10
+        },
+        {
+          "source_id": "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5",
+          "path": "01-base/spec.md",
+          "role": "governing",
+          "sha256": "c41cfd6b2f3e18e557752676e327c9e158b5249d25abddd55ecb0515a6bd3fe3",
+          "section": "4.2",
+          "start_line": 8,
+          "end_line": 8,
+          "start_char": 142,
+          "end_char": 199,
+          "quote": "The receiving desk accepts intake until 16:00 local time.",
+          "section_start_line": 6
+        },
+        {
+          "source_id": "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf",
+          "path": "04-final/spec.md",
+          "role": "draft",
+          "sha256": "5e8d4d90e8b47f1f4ed0ce900f746f278cbb41babbcb98486c632412d67dfbb0",
+          "section": "4.2",
+          "start_line": 8,
+          "end_line": 8,
+          "start_char": 154,
+          "end_char": 211,
+          "quote": "The receiving desk accepts intake until 17:15 local time.",
+          "section_start_line": 6
+        }
+      ],
+      "section_comparisons": [
+        {
+          "section": "4.2",
+          "wording": "different",
+          "passages": [
+            {
+              "source_id": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+              "path": "03-notes/spec.md",
+              "role": "governing",
+              "sha256": "d9c7aa3f3f2c99f82703b756114343426e99ef9522ecbd4f310faa5cb3b4fa59",
+              "section": "4.2",
+              "start_line": 8,
+              "end_line": 8,
+              "start_char": 135,
+              "end_char": 192,
+              "quote": "The receiving desk accepts intake until 15:30 local time.",
+              "section_start_line": 6
+            },
+            {
+              "source_id": "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5",
+              "path": "01-base/spec.md",
+              "role": "governing",
+              "sha256": "c41cfd6b2f3e18e557752676e327c9e158b5249d25abddd55ecb0515a6bd3fe3",
+              "section": "4.2",
+              "start_line": 8,
+              "end_line": 8,
+              "start_char": 142,
+              "end_char": 199,
+              "quote": "The receiving desk accepts intake until 16:00 local time.",
+              "section_start_line": 6
+            },
+            {
+              "source_id": "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf",
+              "path": "04-final/spec.md",
+              "role": "draft",
+              "sha256": "5e8d4d90e8b47f1f4ed0ce900f746f278cbb41babbcb98486c632412d67dfbb0",
+              "section": "4.2",
+              "start_line": 8,
+              "end_line": 8,
+              "start_char": 154,
+              "end_char": 211,
+              "quote": "The receiving desk accepts intake until 17:15 local time.",
+              "section_start_line": 6
+            }
+          ]
+        }
+      ],
+      "holds": [],
+      "components": [],
+      "probes": []
+    },
+    {
+      "id": "receipt_id_rule_replaced",
+      "question": "Does Revision 2 replace the receipt ID rule?",
+      "status": "interpretation_requires_review",
+      "reason": "A reviewer must assess applicability and effect.",
+      "verified_value": null,
+      "proposed_value": false,
+      "candidate": {
+        "id": "receipt_id_rule_replaced",
+        "kind": "interpretation",
+        "value": false,
+        "reason": "Revision 2 expressly limits its change to Section 4.2. Revision 1 places the receipt ID requirement in Section 4.3.",
+        "citations": [
+          {
+            "source": "03-notes/spec.md",
+            "section": "7",
+            "quote": "This revision replaces Section 4.2 of Revision 1 only.",
+            "use": "support"
+          },
+          {
+            "source": "01-base/spec.md",
+            "section": "4.3",
+            "quote": "The clerk records the receipt ID before placing the item in the intake queue.",
+            "use": "support"
+          }
+        ]
+      },
+      "citation_checks": [
+        {
+          "submitted": {
+            "source": "03-notes/spec.md",
+            "section": "7",
+            "quote": "This revision replaces Section 4.2 of Revision 1 only.",
+            "use": "support"
+          },
+          "path_check": "exact_path",
+          "source_id": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+          "path": "03-notes/spec.md",
+          "sha256": "d9c7aa3f3f2c99f82703b756114343426e99ef9522ecbd4f310faa5cb3b4fa59",
+          "span": {
+            "section": "7",
+            "start_line": 12,
+            "end_line": 12,
+            "start_char": 224,
+            "end_char": 278,
+            "quote": "This revision replaces Section 4.2 of Revision 1 only.",
+            "section_start_line": 10
+          },
+          "outcome": "verified_text",
+          "use_check": "eligible_text"
+        },
+        {
+          "submitted": {
+            "source": "01-base/spec.md",
+            "section": "4.3",
+            "quote": "The clerk records the receipt ID before placing the item in the intake queue.",
+            "use": "support"
+          },
+          "path_check": "exact_path",
+          "source_id": "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5",
+          "path": "01-base/spec.md",
+          "sha256": "c41cfd6b2f3e18e557752676e327c9e158b5249d25abddd55ecb0515a6bd3fe3",
+          "span": {
+            "section": "4.3",
+            "start_line": 12,
+            "end_line": 12,
+            "start_char": 229,
+            "end_char": 306,
+            "quote": "The clerk records the receipt ID before placing the item in the intake queue.",
+            "section_start_line": 10
+          },
+          "outcome": "verified_text",
+          "use_check": "eligible_text"
+        }
+      ],
+      "passages": [
+        {
+          "source_id": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+          "path": "03-notes/spec.md",
+          "role": "governing",
+          "sha256": "d9c7aa3f3f2c99f82703b756114343426e99ef9522ecbd4f310faa5cb3b4fa59",
+          "section": "7",
+          "start_line": 12,
+          "end_line": 12,
+          "start_char": 224,
+          "end_char": 278,
+          "quote": "This revision replaces Section 4.2 of Revision 1 only.",
+          "section_start_line": 10
+        },
+        {
+          "source_id": "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5",
+          "path": "01-base/spec.md",
+          "role": "governing",
+          "sha256": "c41cfd6b2f3e18e557752676e327c9e158b5249d25abddd55ecb0515a6bd3fe3",
+          "section": "4.3",
+          "start_line": 12,
+          "end_line": 12,
+          "start_char": 229,
+          "end_char": 306,
+          "quote": "The clerk records the receipt ID before placing the item in the intake queue.",
+          "section_start_line": 10
+        }
+      ],
+      "section_comparisons": [],
+      "holds": [],
+      "components": [],
+      "probes": []
+    },
+    {
+      "id": "draft_cutoff_approved",
+      "question": "Was the proposed 17:15 cutoff approved?",
+      "status": "interpretation_requires_review",
+      "reason": "A reviewer must assess applicability and effect.",
+      "verified_value": null,
+      "proposed_value": false,
+      "candidate": {
+        "id": "draft_cutoff_approved",
+        "kind": "interpretation",
+        "value": false,
+        "reason": "The document that proposes 17:15 expressly says it was not approved.",
+        "citations": [
+          {
+            "source": "04-final/spec.md",
+            "section": "document metadata",
+            "quote": "This proposal was not approved.",
+            "use": "status"
+          },
+          {
+            "source": "04-final/spec.md",
+            "section": "4.2",
+            "quote": "The receiving desk accepts intake until 17:15 local time.",
+            "use": "comparison"
+          }
+        ]
+      },
+      "citation_checks": [
+        {
+          "submitted": {
+            "source": "04-final/spec.md",
+            "section": "document metadata",
+            "quote": "This proposal was not approved.",
+            "use": "status"
+          },
+          "path_check": "exact_path",
+          "source_id": "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf",
+          "path": "04-final/spec.md",
+          "sha256": "5e8d4d90e8b47f1f4ed0ce900f746f278cbb41babbcb98486c632412d67dfbb0",
+          "span": {
+            "section": "document metadata",
+            "start_line": 4,
+            "end_line": 4,
+            "start_char": 90,
+            "end_char": 121,
+            "quote": "This proposal was not approved.",
+            "section_start_line": 1
+          },
+          "outcome": "verified_text",
+          "use_check": "status_evidence"
+        },
+        {
+          "submitted": {
+            "source": "04-final/spec.md",
+            "section": "4.2",
+            "quote": "The receiving desk accepts intake until 17:15 local time.",
+            "use": "comparison"
+          },
+          "path_check": "exact_path",
+          "source_id": "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf",
+          "path": "04-final/spec.md",
+          "sha256": "5e8d4d90e8b47f1f4ed0ce900f746f278cbb41babbcb98486c632412d67dfbb0",
+          "span": {
+            "section": "4.2",
+            "start_line": 8,
+            "end_line": 8,
+            "start_char": 154,
+            "end_char": 211,
+            "quote": "The receiving desk accepts intake until 17:15 local time.",
+            "section_start_line": 6
+          },
+          "outcome": "verified_text",
+          "use_check": "comparison_only"
+        }
+      ],
+      "passages": [
+        {
+          "source_id": "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf",
+          "path": "04-final/spec.md",
+          "role": "draft",
+          "sha256": "5e8d4d90e8b47f1f4ed0ce900f746f278cbb41babbcb98486c632412d67dfbb0",
+          "section": "document metadata",
+          "start_line": 4,
+          "end_line": 4,
+          "start_char": 90,
+          "end_char": 121,
+          "quote": "This proposal was not approved.",
+          "section_start_line": 1
+        },
+        {
+          "source_id": "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf",
+          "path": "04-final/spec.md",
+          "role": "draft",
+          "sha256": "5e8d4d90e8b47f1f4ed0ce900f746f278cbb41babbcb98486c632412d67dfbb0",
+          "section": "4.2",
+          "start_line": 8,
+          "end_line": 8,
+          "start_char": 154,
+          "end_char": 211,
+          "quote": "The receiving desk accepts intake until 17:15 local time.",
+          "section_start_line": 6
+        }
+      ],
+      "section_comparisons": [],
+      "holds": [],
+      "components": [],
+      "probes": []
+    },
+    {
+      "id": "green_first_label_sequence",
+      "question": "Can Appendix C verify that green comes first?",
+      "status": "coverage_hold",
+      "reason": "The source route has unresolved coverage or scope holds.",
+      "verified_value": null,
+      "proposed_value": null,
+      "candidate": {
+        "id": "green_first_label_sequence",
+        "kind": "unresolved",
+        "value": null,
+        "reason": "The supplied text refers to Appendix C for the sequence. The appendix is absent.",
+        "citations": [
+          {
+            "source": "03-notes/spec.md",
+            "section": "8",
+            "quote": "Appendix C shows the tray-label color sequence used at the receiving desk.",
+            "use": "support"
+          }
+        ]
+      },
+      "citation_checks": [
+        {
+          "submitted": {
+            "source": "03-notes/spec.md",
+            "section": "8",
+            "quote": "Appendix C shows the tray-label color sequence used at the receiving desk.",
+            "use": "support"
+          },
+          "path_check": "exact_path",
+          "source_id": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+          "path": "03-notes/spec.md",
+          "sha256": "d9c7aa3f3f2c99f82703b756114343426e99ef9522ecbd4f310faa5cb3b4fa59",
+          "span": {
+            "section": "8",
+            "start_line": 16,
+            "end_line": 16,
+            "start_char": 309,
+            "end_char": 383,
+            "quote": "Appendix C shows the tray-label color sequence used at the receiving desk.",
+            "section_start_line": 14
+          },
+          "outcome": "verified_text",
+          "use_check": "eligible_text"
+        }
+      ],
+      "passages": [
+        {
+          "source_id": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+          "path": "03-notes/spec.md",
+          "role": "governing",
+          "sha256": "d9c7aa3f3f2c99f82703b756114343426e99ef9522ecbd4f310faa5cb3b4fa59",
+          "section": "8",
+          "start_line": 16,
+          "end_line": 16,
+          "start_char": 309,
+          "end_char": 383,
+          "quote": "Appendix C shows the tray-label color sequence used at the receiving desk.",
+          "section_start_line": 14
+        }
+      ],
+      "section_comparisons": [],
+      "holds": [
+        {
+          "code": "source_hold",
+          "path": "appendix-c.md",
+          "reason": "Source readback: missing_source"
+        },
+        {
+          "code": "component_missing",
+          "path": "appendix-c.md",
+          "reason": "Appendix C is unavailable or its scope is unresolved"
+        }
+      ],
+      "components": [
+        {
+          "label": "Appendix C",
+          "path": "appendix-c.md",
+          "available": false,
+          "references": [
+            {
+              "submitted": {
+                "source": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+                "section": "8",
+                "quote": "Appendix C shows the tray-label color sequence used at the receiving desk.",
+                "use": "support"
+              },
+              "path_check": "ledger_id",
+              "source_id": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+              "path": "03-notes/spec.md",
+              "sha256": "d9c7aa3f3f2c99f82703b756114343426e99ef9522ecbd4f310faa5cb3b4fa59",
+              "span": {
+                "section": "8",
+                "start_line": 16,
+                "end_line": 16,
+                "start_char": 309,
+                "end_char": 383,
+                "quote": "Appendix C shows the tray-label color sequence used at the receiving desk.",
+                "section_start_line": 14
+              },
+              "outcome": "verified_text"
+            }
+          ],
+          "reference_required": true
+        }
+      ],
+      "probes": []
+    }
+  ],
+  "reviewed_route": {
+    "schema": "passagebench.reviewed-route/v1",
+    "proposal_status": "complete",
+    "dispositions": [
+      {
+        "source_id": "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5",
+        "path": "01-base/spec.md",
+        "role": "governing",
+        "reason": "Document identifies its supplied status as approved",
+        "evidence": [
+          {
+            "submitted": {
+              "source": "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5",
+              "section": "document metadata",
+              "quote": "Project: Cedar Relay",
+              "start_line": 3,
+              "end_line": 3,
+              "use": "status"
+            },
+            "path_check": "ledger_id",
+            "source_id": "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5",
+            "path": "01-base/spec.md",
+            "sha256": "c41cfd6b2f3e18e557752676e327c9e158b5249d25abddd55ecb0515a6bd3fe3",
+            "span": {
+              "section": "document metadata",
+              "start_line": 3,
+              "end_line": 3,
+              "start_char": 36,
+              "end_char": 56,
+              "quote": "Project: Cedar Relay",
+              "section_start_line": 1
+            },
+            "outcome": "verified_text"
+          },
+          {
+            "submitted": {
+              "source": "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5",
+              "section": "document metadata",
+              "quote": "Revision 1. Status: Approved. Effective: 2026-09-01.",
+              "start_line": 4,
+              "end_line": 4,
+              "use": "status"
+            },
+            "path_check": "ledger_id",
+            "source_id": "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5",
+            "path": "01-base/spec.md",
+            "sha256": "c41cfd6b2f3e18e557752676e327c9e158b5249d25abddd55ecb0515a6bd3fe3",
+            "span": {
+              "section": "document metadata",
+              "start_line": 4,
+              "end_line": 4,
+              "start_char": 57,
+              "end_char": 109,
+              "quote": "Revision 1. Status: Approved. Effective: 2026-09-01.",
+              "section_start_line": 1
+            },
+            "outcome": "verified_text"
+          },
+          {
+            "submitted": {
+              "source": "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5",
+              "section": "document metadata",
+              "quote": "Revision 1. Status: Approved. Effective: 2026-09-01.",
+              "start_line": 4,
+              "end_line": 4,
+              "use": "status"
+            },
+            "path_check": "ledger_id",
+            "source_id": "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5",
+            "path": "01-base/spec.md",
+            "sha256": "c41cfd6b2f3e18e557752676e327c9e158b5249d25abddd55ecb0515a6bd3fe3",
+            "span": {
+              "section": "document metadata",
+              "start_line": 4,
+              "end_line": 4,
+              "start_char": 57,
+              "end_char": 109,
+              "quote": "Revision 1. Status: Approved. Effective: 2026-09-01.",
+              "section_start_line": 1
+            },
+            "outcome": "verified_text"
+          },
+          {
+            "submitted": {
+              "source": "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5",
+              "section": "document metadata",
+              "quote": "Revision 1. Status: Approved. Effective: 2026-09-01.",
+              "start_line": 4,
+              "end_line": 4,
+              "use": "status"
+            },
+            "path_check": "ledger_id",
+            "source_id": "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5",
+            "path": "01-base/spec.md",
+            "sha256": "c41cfd6b2f3e18e557752676e327c9e158b5249d25abddd55ecb0515a6bd3fe3",
+            "span": {
+              "section": "document metadata",
+              "start_line": 4,
+              "end_line": 4,
+              "start_char": 57,
+              "end_char": 109,
+              "quote": "Revision 1. Status: Approved. Effective: 2026-09-01.",
+              "section_start_line": 1
+            },
+            "outcome": "verified_text"
+          }
+        ],
+        "relationships": [],
+        "proposed": {
+          "source": "01-base/spec.md",
+          "role": "governing",
+          "reason": "Approved first revision."
+        },
+        "proposed_evidence_checks": [],
+        "readback": "opened"
+      },
+      {
+        "source_id": "src-ef999e251bb8fdf4eafeef185e0004fd75c1072d98a6c7f8db1486c9f44bdd6d",
+        "path": "02-neighbor/spec.md",
+        "role": "excluded",
+        "reason": "Source identifies 'Cedar Relay North' under Project",
+        "evidence": [
+          {
+            "submitted": {
+              "source": "src-ef999e251bb8fdf4eafeef185e0004fd75c1072d98a6c7f8db1486c9f44bdd6d",
+              "section": "document metadata",
+              "quote": "Project: Cedar Relay North",
+              "start_line": 3,
+              "end_line": 3,
+              "use": "status"
+            },
+            "path_check": "ledger_id",
+            "source_id": "src-ef999e251bb8fdf4eafeef185e0004fd75c1072d98a6c7f8db1486c9f44bdd6d",
+            "path": "02-neighbor/spec.md",
+            "sha256": "e0adf46a0913930050a0718faf35407cc416ae06c2769b740000c601cae3fc8d",
+            "span": {
+              "section": "document metadata",
+              "start_line": 3,
+              "end_line": 3,
+              "start_char": 42,
+              "end_char": 68,
+              "quote": "Project: Cedar Relay North",
+              "section_start_line": 1
+            },
+            "outcome": "verified_text"
+          },
+          {
+            "submitted": {
+              "source": "src-ef999e251bb8fdf4eafeef185e0004fd75c1072d98a6c7f8db1486c9f44bdd6d",
+              "section": "document metadata",
+              "quote": "Revision 3. Status: Approved. Effective: 2026-09-14.",
+              "start_line": 4,
+              "end_line": 4,
+              "use": "status"
+            },
+            "path_check": "ledger_id",
+            "source_id": "src-ef999e251bb8fdf4eafeef185e0004fd75c1072d98a6c7f8db1486c9f44bdd6d",
+            "path": "02-neighbor/spec.md",
+            "sha256": "e0adf46a0913930050a0718faf35407cc416ae06c2769b740000c601cae3fc8d",
+            "span": {
+              "section": "document metadata",
+              "start_line": 4,
+              "end_line": 4,
+              "start_char": 69,
+              "end_char": 121,
+              "quote": "Revision 3. Status: Approved. Effective: 2026-09-14.",
+              "section_start_line": 1
+            },
+            "outcome": "verified_text"
+          },
+          {
+            "submitted": {
+              "source": "src-ef999e251bb8fdf4eafeef185e0004fd75c1072d98a6c7f8db1486c9f44bdd6d",
+              "section": "document metadata",
+              "quote": "Revision 3. Status: Approved. Effective: 2026-09-14.",
+              "start_line": 4,
+              "end_line": 4,
+              "use": "status"
+            },
+            "path_check": "ledger_id",
+            "source_id": "src-ef999e251bb8fdf4eafeef185e0004fd75c1072d98a6c7f8db1486c9f44bdd6d",
+            "path": "02-neighbor/spec.md",
+            "sha256": "e0adf46a0913930050a0718faf35407cc416ae06c2769b740000c601cae3fc8d",
+            "span": {
+              "section": "document metadata",
+              "start_line": 4,
+              "end_line": 4,
+              "start_char": 69,
+              "end_char": 121,
+              "quote": "Revision 3. Status: Approved. Effective: 2026-09-14.",
+              "section_start_line": 1
+            },
+            "outcome": "verified_text"
+          },
+          {
+            "submitted": {
+              "source": "src-ef999e251bb8fdf4eafeef185e0004fd75c1072d98a6c7f8db1486c9f44bdd6d",
+              "section": "document metadata",
+              "quote": "Revision 3. Status: Approved. Effective: 2026-09-14.",
+              "start_line": 4,
+              "end_line": 4,
+              "use": "status"
+            },
+            "path_check": "ledger_id",
+            "source_id": "src-ef999e251bb8fdf4eafeef185e0004fd75c1072d98a6c7f8db1486c9f44bdd6d",
+            "path": "02-neighbor/spec.md",
+            "sha256": "e0adf46a0913930050a0718faf35407cc416ae06c2769b740000c601cae3fc8d",
+            "span": {
+              "section": "document metadata",
+              "start_line": 4,
+              "end_line": 4,
+              "start_char": 69,
+              "end_char": 121,
+              "quote": "Revision 3. Status: Approved. Effective: 2026-09-14.",
+              "section_start_line": 1
+            },
+            "outcome": "verified_text"
+          }
+        ],
+        "relationships": [],
+        "proposed": {
+          "source": "02-neighbor/spec.md",
+          "role": "excluded",
+          "reason": "Different project.",
+          "evidence": [
+            {
+              "source": "02-neighbor/spec.md",
+              "section": "document metadata",
+              "quote": "Project: Cedar Relay North",
+              "use": "status"
+            }
+          ]
+        },
+        "proposed_evidence_checks": [
+          {
+            "submitted": {
+              "source": "02-neighbor/spec.md",
+              "section": "document metadata",
+              "quote": "Project: Cedar Relay North",
+              "use": "status"
+            },
+            "path_check": "exact_path",
+            "source_id": "src-ef999e251bb8fdf4eafeef185e0004fd75c1072d98a6c7f8db1486c9f44bdd6d",
+            "path": "02-neighbor/spec.md",
+            "sha256": "e0adf46a0913930050a0718faf35407cc416ae06c2769b740000c601cae3fc8d",
+            "span": {
+              "section": "document metadata",
+              "start_line": 3,
+              "end_line": 3,
+              "start_char": 42,
+              "end_char": 68,
+              "quote": "Project: Cedar Relay North",
+              "section_start_line": 1
+            },
+            "outcome": "verified_text"
+          }
+        ],
+        "readback": "opened"
+      },
+      {
+        "source_id": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+        "path": "03-notes/spec.md",
+        "role": "governing",
+        "reason": "Document identifies its supplied status as approved",
+        "evidence": [
+          {
+            "submitted": {
+              "source": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+              "section": "document metadata",
+              "quote": "Project: Cedar Relay",
+              "start_line": 3,
+              "end_line": 3,
+              "use": "status"
+            },
+            "path_check": "ledger_id",
+            "source_id": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+            "path": "03-notes/spec.md",
+            "sha256": "d9c7aa3f3f2c99f82703b756114343426e99ef9522ecbd4f310faa5cb3b4fa59",
+            "span": {
+              "section": "document metadata",
+              "start_line": 3,
+              "end_line": 3,
+              "start_char": 29,
+              "end_char": 49,
+              "quote": "Project: Cedar Relay",
+              "section_start_line": 1
+            },
+            "outcome": "verified_text"
+          },
+          {
+            "submitted": {
+              "source": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+              "section": "document metadata",
+              "quote": "Revision 2. Status: Approved. Effective: 2026-10-01.",
+              "start_line": 4,
+              "end_line": 4,
+              "use": "status"
+            },
+            "path_check": "ledger_id",
+            "source_id": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+            "path": "03-notes/spec.md",
+            "sha256": "d9c7aa3f3f2c99f82703b756114343426e99ef9522ecbd4f310faa5cb3b4fa59",
+            "span": {
+              "section": "document metadata",
+              "start_line": 4,
+              "end_line": 4,
+              "start_char": 50,
+              "end_char": 102,
+              "quote": "Revision 2. Status: Approved. Effective: 2026-10-01.",
+              "section_start_line": 1
+            },
+            "outcome": "verified_text"
+          },
+          {
+            "submitted": {
+              "source": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+              "section": "document metadata",
+              "quote": "Revision 2. Status: Approved. Effective: 2026-10-01.",
+              "start_line": 4,
+              "end_line": 4,
+              "use": "status"
+            },
+            "path_check": "ledger_id",
+            "source_id": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+            "path": "03-notes/spec.md",
+            "sha256": "d9c7aa3f3f2c99f82703b756114343426e99ef9522ecbd4f310faa5cb3b4fa59",
+            "span": {
+              "section": "document metadata",
+              "start_line": 4,
+              "end_line": 4,
+              "start_char": 50,
+              "end_char": 102,
+              "quote": "Revision 2. Status: Approved. Effective: 2026-10-01.",
+              "section_start_line": 1
+            },
+            "outcome": "verified_text"
+          },
+          {
+            "submitted": {
+              "source": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+              "section": "document metadata",
+              "quote": "Revision 2. Status: Approved. Effective: 2026-10-01.",
+              "start_line": 4,
+              "end_line": 4,
+              "use": "status"
+            },
+            "path_check": "ledger_id",
+            "source_id": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+            "path": "03-notes/spec.md",
+            "sha256": "d9c7aa3f3f2c99f82703b756114343426e99ef9522ecbd4f310faa5cb3b4fa59",
+            "span": {
+              "section": "document metadata",
+              "start_line": 4,
+              "end_line": 4,
+              "start_char": 50,
+              "end_char": 102,
+              "quote": "Revision 2. Status: Approved. Effective: 2026-10-01.",
+              "section_start_line": 1
+            },
+            "outcome": "verified_text"
+          }
+        ],
+        "relationships": [
+          {
+            "submitted": {
+              "source": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+              "section": "7",
+              "quote": "This revision replaces Section 4.2 of Revision 1 only.",
+              "start_line": 12,
+              "end_line": 12,
+              "use": "status"
+            },
+            "path_check": "ledger_id",
+            "source_id": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+            "path": "03-notes/spec.md",
+            "sha256": "d9c7aa3f3f2c99f82703b756114343426e99ef9522ecbd4f310faa5cb3b4fa59",
+            "span": {
+              "section": "7",
+              "start_line": 12,
+              "end_line": 12,
+              "start_char": 224,
+              "end_char": 278,
+              "quote": "This revision replaces Section 4.2 of Revision 1 only.",
+              "section_start_line": 10
+            },
+            "outcome": "verified_text"
+          }
+        ],
+        "proposed": {
+          "source": "03-notes/spec.md",
+          "role": "governing",
+          "reason": "Approved later revision with limited scope."
+        },
+        "proposed_evidence_checks": [],
+        "readback": "opened"
+      },
+      {
+        "source_id": "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf",
+        "path": "04-final/spec.md",
+        "role": "draft",
+        "reason": "Document identifies its supplied status as discussion draft",
+        "evidence": [
+          {
+            "submitted": {
+              "source": "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf",
+              "section": "document metadata",
+              "quote": "Project: Cedar Relay",
+              "start_line": 3,
+              "end_line": 3,
+              "use": "status"
+            },
+            "path_check": "ledger_id",
+            "source_id": "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf",
+            "path": "04-final/spec.md",
+            "sha256": "5e8d4d90e8b47f1f4ed0ce900f746f278cbb41babbcb98486c632412d67dfbb0",
+            "span": {
+              "section": "document metadata",
+              "start_line": 3,
+              "end_line": 3,
+              "start_char": 31,
+              "end_char": 51,
+              "quote": "Project: Cedar Relay",
+              "section_start_line": 1
+            },
+            "outcome": "verified_text"
+          },
+          {
+            "submitted": {
+              "source": "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf",
+              "section": "document metadata",
+              "quote": "Revision 3. Status: Discussion draft. This proposal was not approved.",
+              "start_line": 4,
+              "end_line": 4,
+              "use": "status"
+            },
+            "path_check": "ledger_id",
+            "source_id": "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf",
+            "path": "04-final/spec.md",
+            "sha256": "5e8d4d90e8b47f1f4ed0ce900f746f278cbb41babbcb98486c632412d67dfbb0",
+            "span": {
+              "section": "document metadata",
+              "start_line": 4,
+              "end_line": 4,
+              "start_char": 52,
+              "end_char": 121,
+              "quote": "Revision 3. Status: Discussion draft. This proposal was not approved.",
+              "section_start_line": 1
+            },
+            "outcome": "verified_text"
+          },
+          {
+            "submitted": {
+              "source": "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf",
+              "section": "document metadata",
+              "quote": "Revision 3. Status: Discussion draft. This proposal was not approved.",
+              "start_line": 4,
+              "end_line": 4,
+              "use": "status"
+            },
+            "path_check": "ledger_id",
+            "source_id": "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf",
+            "path": "04-final/spec.md",
+            "sha256": "5e8d4d90e8b47f1f4ed0ce900f746f278cbb41babbcb98486c632412d67dfbb0",
+            "span": {
+              "section": "document metadata",
+              "start_line": 4,
+              "end_line": 4,
+              "start_char": 52,
+              "end_char": 121,
+              "quote": "Revision 3. Status: Discussion draft. This proposal was not approved.",
+              "section_start_line": 1
+            },
+            "outcome": "verified_text"
+          },
+          {
+            "submitted": {
+              "source": "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf",
+              "section": "document metadata",
+              "quote": "Revision 3. Status: Discussion draft. This proposal was not approved.",
+              "start_line": 4,
+              "end_line": 4,
+              "use": "status"
+            },
+            "path_check": "ledger_id",
+            "source_id": "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf",
+            "path": "04-final/spec.md",
+            "sha256": "5e8d4d90e8b47f1f4ed0ce900f746f278cbb41babbcb98486c632412d67dfbb0",
+            "span": {
+              "section": "document metadata",
+              "start_line": 4,
+              "end_line": 4,
+              "start_char": 52,
+              "end_char": 121,
+              "quote": "Revision 3. Status: Discussion draft. This proposal was not approved.",
+              "section_start_line": 1
+            },
+            "outcome": "verified_text"
+          }
+        ],
+        "relationships": [],
+        "proposed": {
+          "source": "04-final/spec.md",
+          "role": "draft",
+          "reason": "The source explicitly describes a draft."
+        },
+        "proposed_evidence_checks": [],
+        "readback": "opened"
+      },
+      {
+        "source_id": "src-1b040012980420d269c4f527b9ac153d75f24263f7d83cf614e49fcc1818040a",
+        "path": "appendix-c.md",
+        "role": "held",
+        "reason": "Source readback: missing_source",
+        "evidence": [],
+        "relationships": [],
+        "proposed": {
+          "source": "appendix-c.md",
+          "role": "held",
+          "reason": "Appendix C was not supplied."
+        },
+        "proposed_evidence_checks": [],
+        "readback": "missing_source"
+      }
+    ],
+    "issues": [
+      {
+        "id": "approved_cutoff",
+        "proposed_sources": [
+          "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+          "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf",
+          "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5"
+        ],
+        "selected_sources": [
+          "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5",
+          "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+          "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf"
+        ],
+        "added_by_audit": [],
+        "removed_by_audit": [],
+        "selection_reasons": {
+          "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5": "Proposed for this issue and retained by audit",
+          "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e": "Proposed for this issue and retained by audit",
+          "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf": "Proposed for this issue and retained by audit"
+        },
+        "holds": [],
+        "components": [],
+        "probes": []
+      },
+      {
+        "id": "receipt_id_rule_replaced",
+        "proposed_sources": [
+          "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+          "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5"
+        ],
+        "selected_sources": [
+          "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5",
+          "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+          "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf"
+        ],
+        "added_by_audit": [
+          "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf"
+        ],
+        "removed_by_audit": [],
+        "selection_reasons": {
+          "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5": "Proposed for this issue and retained by audit",
+          "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e": "Proposed for this issue and retained by audit",
+          "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf": "Retained because applicability or comparison value cannot safely be ruled out"
+        },
+        "holds": [],
+        "components": [],
+        "probes": []
+      },
+      {
+        "id": "draft_cutoff_approved",
+        "proposed_sources": [
+          "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf"
+        ],
+        "selected_sources": [
+          "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5",
+          "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+          "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf"
+        ],
+        "added_by_audit": [
+          "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5",
+          "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e"
+        ],
+        "removed_by_audit": [],
+        "selection_reasons": {
+          "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5": "Retained because applicability or comparison value cannot safely be ruled out",
+          "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e": "Retained because applicability or comparison value cannot safely be ruled out",
+          "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf": "Proposed for this issue and retained by audit"
+        },
+        "holds": [],
+        "components": [],
+        "probes": []
+      },
+      {
+        "id": "green_first_label_sequence",
+        "proposed_sources": [
+          "src-1b040012980420d269c4f527b9ac153d75f24263f7d83cf614e49fcc1818040a",
+          "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e"
+        ],
+        "selected_sources": [
+          "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5",
+          "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+          "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf",
+          "src-1b040012980420d269c4f527b9ac153d75f24263f7d83cf614e49fcc1818040a"
+        ],
+        "added_by_audit": [
+          "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5",
+          "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf"
+        ],
+        "removed_by_audit": [],
+        "selection_reasons": {
+          "src-6ecf33ef30eb06573b73dde96c6dda6a3f3b2efa343ce4f769f437fb72d859c5": "Retained because applicability or comparison value cannot safely be ruled out",
+          "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e": "Proposed for this issue and retained by audit",
+          "src-46c72fb43c5659d46285a9a8fbf328b2f73d168a8ad9d1810339c5fe7088dfaf": "Retained because applicability or comparison value cannot safely be ruled out",
+          "src-1b040012980420d269c4f527b9ac153d75f24263f7d83cf614e49fcc1818040a": "Declared issue dependency"
+        },
+        "holds": [
+          {
+            "code": "source_hold",
+            "path": "appendix-c.md",
+            "reason": "Source readback: missing_source"
+          },
+          {
+            "code": "component_missing",
+            "path": "appendix-c.md",
+            "reason": "Appendix C is unavailable or its scope is unresolved"
+          }
+        ],
+        "components": [
+          {
+            "label": "Appendix C",
+            "path": "appendix-c.md",
+            "available": false,
+            "references": [
+              {
+                "submitted": {
+                  "source": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+                  "section": "8",
+                  "quote": "Appendix C shows the tray-label color sequence used at the receiving desk.",
+                  "use": "support"
+                },
+                "path_check": "ledger_id",
+                "source_id": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+                "path": "03-notes/spec.md",
+                "sha256": "d9c7aa3f3f2c99f82703b756114343426e99ef9522ecbd4f310faa5cb3b4fa59",
+                "span": {
+                  "section": "8",
+                  "start_line": 16,
+                  "end_line": 16,
+                  "start_char": 309,
+                  "end_char": 383,
+                  "quote": "Appendix C shows the tray-label color sequence used at the receiving desk.",
+                  "section_start_line": 14
+                },
+                "outcome": "verified_text"
+              }
+            ],
+            "reference_required": true
+          }
+        ],
+        "probes": []
+      }
+    ],
+    "audit_notes": [],
+    "component_references": [
+      {
+        "label": "Appendix C",
+        "declared_dependency": true,
+        "check": {
+          "submitted": {
+            "source": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+            "section": "8",
+            "quote": "Appendix C shows the tray-label color sequence used at the receiving desk.",
+            "start_line": 16,
+            "end_line": 16,
+            "use": "status"
+          },
+          "path_check": "ledger_id",
+          "source_id": "src-3e4fe6d87743a33e39d3f2f63f2e338e28848c5a7e5ac8ddcee1d596ad69487e",
+          "path": "03-notes/spec.md",
+          "sha256": "d9c7aa3f3f2c99f82703b756114343426e99ef9522ecbd4f310faa5cb3b4fa59",
+          "span": {
+            "section": "8",
+            "start_line": 16,
+            "end_line": 16,
+            "start_char": 309,
+            "end_char": 383,
+            "quote": "Appendix C shows the tray-label color sequence used at the receiving desk.",
+            "section_start_line": 14
+          },
+          "outcome": "verified_text"
+        }
+      }
+    ]
+  },
+  "receipt": {
+    "schema": "passagebench.receipt/v1",
+    "operation": "review",
+    "document_import": {
+      "schema": "passagebench.document-import/v1",
+      "adapter": "plain-files"
+    },
+    "provider_calls_this_operation": [
+      "comparison"
+    ],
+    "source_readbacks": {
+      "01-base/spec.md": "opened",
+      "02-neighbor/spec.md": "opened",
+      "03-notes/spec.md": "opened",
+      "04-final/spec.md": "opened",
+      "appendix-c.md": "missing_source"
+    },
+    "checks": {
+      "route_audit": true,
+      "sha256_readback_opened": 4,
+      "citation_checks_recorded": 29,
+      "exact_passages_confirmed": 29,
+      "component_checks": 1,
+      "absence_checks": 0,
+      "authority_or_effect_review": false
+    },
+    "providers": {
+      "route": {
+        "schema": "passagebench.provider-response/v1",
+        "adapter": "replay",
+        "model": null,
+        "status": "complete",
+        "finish_reason": "reviewed",
+        "usage": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "reasoning_tokens": null
+        },
+        "elapsed_ms": null,
+        "detail": null,
+        "task": {
+          "schema": "passagebench.provider-task/v1",
+          "stage": "route",
+          "budget": {
+            "timeout_seconds": 300,
+            "output_tokens": 12000
+          },
+          "full_texts_supplied": 4,
+          "source_entries_supplied": 5
+        }
+      },
+      "comparison": {
+        "schema": "passagebench.provider-response/v1",
+        "adapter": "replay",
+        "model": null,
+        "status": "complete",
+        "finish_reason": "reviewed",
+        "usage": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "reasoning_tokens": null
+        },
+        "elapsed_ms": null,
+        "detail": null,
+        "task": {
+          "schema": "passagebench.provider-task/v1",
+          "stage": "comparison",
+          "budget": {
+            "timeout_seconds": 300,
+            "output_tokens": 12000
+          },
+          "full_texts_supplied": 3,
+          "source_entries_supplied": 4
+        }
+      }
+    }
+  }
+}

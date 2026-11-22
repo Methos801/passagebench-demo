@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Follow a fictional document review from source routing through a checked quotation and unresolved issues.">
+  <meta name="theme-color" content="#143338">
+  <title>Fictional review demo · PassageBench</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead"><div class="bar wrap">
+    <a class="wordmark" href="./"><span class="mark" aria-hidden="true">PB</span>PassageBench</a>
+    <nav aria-label="Main navigation">
+      <a href="./">Overview</a>
+      <a href="review-demo.html">Contract review</a>
+      <a href="demo.html" aria-current="page">Version comparison</a>
+    </nav>
+  </div></header>
+
+  <main id="main" class="wrap demo" tabindex="-1">
+    <section class="demo-intro">
+      <p class="eyebrow">Fictional replay · Cedar Relay</p>
+      <h1>A later revision, a draft labeled final, and a missing diagram.</h1>
+      <p class="lede">The reviewer asks which cutoff was approved, what stayed in effect, and whether Appendix C confirms a green-first label sequence.</p>
+      <div class="actions">
+        <a class="button" href="sample/intake-review.md" download>Download Markdown review</a>
+        <a class="subtle-link" href="sample/intake-review.json" download>Download JSON review</a>
+      </div>
+    </section>
+
+    <section class="demo-section" aria-labelledby="route">
+      <div>
+        <p class="eyebrow">Reviewed route</p>
+        <h2 id="route">A filename can point the wrong way</h2>
+        <p class="muted">The approved revision appears under “notes.” The nearby project stays outside the route because its own project field identifies Cedar Relay North.</p>
+      </div>
+      <table>
+        <thead><tr><th scope="col">Record</th><th scope="col">Disposition</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><code>01-base/spec.md</code></th><td>Approved base revision</td></tr>
+          <tr><th scope="row"><code>02-neighbor/spec.md</code></th><td>Excluded · Cedar Relay North</td></tr>
+          <tr><th scope="row"><code>03-notes/spec.md</code></th><td>Approved revision of § 4.2</td></tr>
+          <tr><th scope="row"><code>04-final/spec.md</code></th><td>Unapproved draft for comparison</td></tr>
+          <tr><th scope="row"><code>appendix-c.md</code></th><td>Missing · label question held</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="demo-section" aria-labelledby="passages">
+      <div>
+        <p class="eyebrow">Passage comparison</p>
+        <h2 id="passages">The cutoff changes. The receipt rule has its own section.</h2>
+        <p class="muted">The replay proposes 15:30 and carries forward the receipt ID rule. The verifier confirms the exact passages. Their effect is recorded as a proposed interpretation.</p>
+      </div>
+      <div class="evidence">
+        <div class="record">
+          <p class="file">01-base/spec.md <span>§ 4.2 · line 8</span></p>
+          <blockquote class="passage">The receiving desk accepts intake until 16:00 local time.</blockquote>
+        </div>
+        <div class="record">
+          <p class="file">03-notes/spec.md <span>§ 4.2 · line 8</span></p>
+          <blockquote class="passage">The receiving desk accepts intake until 15:30 local time.</blockquote>
+        </div>
+        <div class="record">
+          <p class="file">03-notes/spec.md <span>§ 7 · line 12</span></p>
+          <blockquote class="passage">This revision replaces Section 4.2 of Revision 1 only.</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="demo-section" aria-labelledby="hold">
+      <div>
+        <p class="eyebrow">Evidence hold</p>
+        <h2 id="hold">The missing diagram leaves one question open</h2>
+        <p class="muted">The revision says where to find the sequence. The referenced appendix was absent from the selection.</p>
+      </div>
+      <div class="evidence">
+        <div class="record">
+          <p class="file">03-notes/spec.md <span>§ 8 · line 16</span></p>
+          <blockquote class="passage">Appendix C shows the tray-label color sequence used at the receiving desk.</blockquote>
+          <p class="tag amber">Label sequence unresolved</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="run" aria-labelledby="stress">
+      <div>
+        <p class="eyebrow">Fictional replay · Cedar Quay</p>
+        <h2 id="stress">See the false-premise audit</h2>
+        <p class="muted">The association fixture tests similar source names, an unadopted proposal, an invented quotation, and an 18-inch measurement from a drawing that was never supplied.</p>
+      </div>
+      <a class="button" href="sample/association-stress-review.md" download>Download stress review</a>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <span>PassageBench</span><a href="index.html">Workbench overview</a>
+  </footer>
+</body>
+</html>
