@@ -15,6 +15,7 @@
     <nav aria-label="Main navigation">
       <a href="./" aria-current="page">Overview</a>
       <a href="review-demo.html">Contract review</a>
+      <a href="partial-release.html">Partial release</a>
       <a href="demo.html">Version comparison</a>
     </nav>
   </div></header>
@@ -28,29 +29,69 @@
         <p class="lede">PassageBench traces a finding through the definitions, amendments, and exceptions that shape it. The review keeps exact quotations and open questions visible. It also separates what a source says from what the model says it means.</p>
         <div class="actions">
           <a class="button" href="review-demo.html">Explore the contract review</a>
-          <a class="quiet-link" href="demo.html">Follow the version comparison</a>
+          <a class="quiet-link" href="partial-release.html">Trace a partial release</a>
+          <a class="quiet-link" href="#benchmarks">See the benchmarks</a>
         </div>
-        <p class="hero-note">The walkthroughs use fictional records. The contract review and the notice-recipient test are both shown on the page.</p>
+        <p class="hero-note">The walkthroughs use fictional records. The examples cover a service renewal, a partial easement release, and a notice-recipient audit.</p>
       </div>
       <article class="evidence" aria-label="Example from a fictional review">
         <header>
-          <p class="eyebrow">Fictional Willow contract</p>
+          <p class="eyebrow">Fictional Millstone contract</p>
           <h2>What does the customer owe, and when?</h2>
         </header>
-        <p class="finding">The amendment sets the price at $9,500. Payment remains due within 30 calendar days after written Acceptance.</p>
+        <p class="finding">The renewal sets the fee at $2,250. Payment is due within 20 calendar days after Acceptance.</p>
         <div class="record">
-          <p class="file">price-amendment.txt <span>§ 1 · line 5</span></p>
-          <p class="passage">“This amendment replaces the price in Section 2 of the Pilot Agreement with <strong>$9,500.</strong>”</p>
+          <p class="file">02-signed-renewal.md <span>§ 1 · Renewal charges</span></p>
+          <p class="passage">“The monthly fee is <strong>$2,250.</strong> Payment is due within 20 calendar days after Acceptance.”</p>
           <p class="tag green">Price amended</p>
         </div>
         <div class="record">
-          <p class="file">agreement.md <span>§ 1 · line 8</span></p>
-          <p class="passage">“Acceptance” means written confirmation by the Customer after testing.</p>
+          <p class="file">01-master-agreement.md <span>§ 1 · Acceptance</span></p>
+          <p class="passage">“Acceptance” means written approval by the customer's records supervisor after delivery of the page-count reconciliation.</p>
           <p class="tag green">Payment trigger retained</p>
         </div>
-        <div class="record bottom">Schedule B is missing. The acceptance tests remain open.</div>
+        <div class="record bottom">The approval date remains open. It starts the payment clock.</div>
       </article>
       </div>
+    </section>
+
+    <section class="bench wrap" id="benchmarks" aria-labelledby="bench-heading">
+      <header class="bench-intro">
+        <p class="eyebrow">Local evaluations · Fictional records</p>
+        <h2 id="bench-heading">What changed when we added PassageBench?</h2>
+        <p class="muted">A paired review, a routing replay, and a live handoff measure different parts of the workflow.</p>
+      </header>
+      <div class="bench-grid">
+        <article class="bench-card">
+          <h3>Same model, more correct answers</h3>
+          <p class="muted">Correct answers across three fictional packets using the same Bonsai 27B model.</p>
+          <div class="metric-row"><span>Direct prompt</span><strong>41/43</strong><div class="metric-track" aria-hidden="true"><span class="control" style="width:95.34883720930233%"></span></div></div>
+          <div class="metric-row"><span>With PassageBench</span><strong>43/43</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:100%"></span></div></div>
+          <p class="bench-detail">The difference came from two declaration classifications. Both arms scored 11/11 on each of the contract and property packets.</p>
+        </article>
+        <article class="bench-card">
+          <h3>More 9B reviews start in the right mode</h3>
+          <p class="muted">Audited answers delivered per repeat, using the same recorded Qwen3.5 9B replies.</p>
+          <div class="metric-row"><span>Rules only</span><strong>29/54</strong><div class="metric-track" aria-hidden="true"><span class="control" style="width:53.7037037037037%"></span></div></div>
+          <div class="metric-row"><span>Rules + decision model</span><strong>43/54</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:79.62962962962963%"></span></div></div>
+          <p class="bench-detail">Correct routing rose from 6 to 8 of 11 review requests. A separate live handoff answered 4/4 questions with 5/5 evidence checks.</p>
+        </article>
+        <article class="bench-card">
+          <h3>Route first, then call Ornith</h3>
+          <p class="muted">Correct route decisions across six requests in a small Ornith 35B routing pilot.</p>
+          <div class="metric-row"><span>Ornith self-routing (Mac)</span><strong>3/6</strong><div class="metric-track" aria-hidden="true"><span class="control" style="width:50%"></span></div></div>
+          <div class="metric-row"><span>Rules + Kev (Windows)</span><strong>5/6</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:83.33333333333333%"></span></div></div>
+          <p class="bench-detail">In a separate live review of two packets, Ornith answered 9/9 with 11/12 required evidence passages. One answer lacked its supporting grant citation.</p>
+        </article>
+      </div>
+      <details class="bench-method">
+        <summary>How the comparisons were run</summary>
+        <dl>
+          <div><dt>27B paired review</dt><dd>One earlier run per arm across three frozen packs, with common scope, questions and scoring. The direct arm received the original documents. PassageBench also supplied its source ledger and classification checks. Readback resolved 53/56 required citations as returned with PassageBench. The direct arm used unresolvable locators as returned, with 52/56 passages recoverable after unambiguous path repair. The direct arm took 288 seconds in total, compared with 306 seconds with PassageBench in this run.</dd></div>
+          <div><dt>9B routing replay</dt><dd>Eleven review requests and five control requests were run twice. The graph counts audited answers delivered on the review requests, with the saved reviewer replies held fixed. More correct routes delivered more of those answers. A fresh version-comparison run separately checked the full handoff.</dd></div>
+          <div><dt>Ornith pilot</dt><dd>The routing comparison used six identical request and selection pairs across two local runtimes. Kev is the decision model in the rules-first workflow. The live pilot used Ornith 1.5 35B A3B MLX on a MacBook through oMLX. One packet used the decision model first and the other took a clear rules shortcut. This pilot measures handoff feasibility and leaves the quality effect of the gate on Ornith’s answers open.</dd></div>
+        </dl>
+      </details>
     </section>
 
     <div class="wrap">
@@ -73,7 +114,7 @@
     <section class="method wrap" aria-labelledby="method-heading">
       <h2 id="method-heading">From selected files to a review you can audit</h2>
       <dl class="steps">
-        <div><dt>Map the provisions</dt><dd>Locate duties, rights, terms, dates, and missing or ambiguous references.</dd></div>
+        <div><dt>Route the request</dt><dd>Choose a review method and confirm the source selection before opening the documents.</dd></div>
         <div><dt>Read across documents</dt><dd>Trace how a condition, exception, or later amendment changes the practical result.</dd></div>
         <div><dt>Verify and hand off</dt><dd>Read back exact citations and carry open questions into Markdown and JSON.</dd></div>
       </dl>

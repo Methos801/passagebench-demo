@@ -84,8 +84,33 @@ th, td { padding: .55rem .72rem; border: 1px solid var(--line); text-align: left
 tbody th { font-weight: 400; }
 thead { color: var(--ink); background: #e5f0e9; }
 
+.bench { padding-block: clamp(2.6rem, 5vw, 4rem); }
+.bench-intro { max-width: 43rem; margin-bottom: 1.5rem; }
+.bench-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.bench-card, .bench-method { padding: clamp(1rem, 2.1vw, 1.45rem); background: var(--surface); border: 1px solid var(--line); border-radius: .65rem; }
+.bench-card { display: grid; grid-template-rows: auto minmax(4.8rem, auto) auto auto 1fr; align-content: start; }
+.bench-card h3 { margin: 0; color: var(--ink); font-size: 1.23rem; line-height: 1.24; letter-spacing: -.02em; }
+.bench-card .muted, .bench-detail { color: var(--muted); font-size: .94rem; }
+.metric-row { display: grid; grid-template-columns: 1fr auto; gap: .24rem .5rem; align-items: baseline; margin-top: .72rem; font-size: .89rem; }
+.metric-row strong { color: var(--ink); font-variant-numeric: tabular-nums; }
+.metric-track { grid-column: 1 / -1; height: .52rem; border-radius: .25rem; overflow: hidden; background: #e5eeea; }
+.metric-track span { display: block; height: 100%; border-radius: inherit; }
+.metric-track .control { background: #628480; }
+.metric-track .candidate { background: var(--teal); }
+.bench-detail { margin-top: .9rem; padding-top: .8rem; border-top: 1px solid var(--line); }
+.bench-method { margin-top: 1rem; }
+.bench-method summary { cursor: pointer; color: var(--teal); font-weight: 700; }
+.bench-method dl { margin-top: .7rem; }
+.bench-method dl > div + div { margin-top: .8rem; }
+.bench-method dt { color: var(--ink); font-weight: 700; }
+.bench-method dd { color: var(--muted); }
+@media (min-width: 52.01rem) {
+  .bench-card { grid-template-rows: subgrid; grid-row: span 5; }
+}
+
 @media (max-width: 52rem) {
-  .hero-grid, .run, .demo-section { grid-template-columns: minmax(0, 1fr); }
+  .hero-grid, .run, .demo-section, .bench-grid { grid-template-columns: minmax(0, 1fr); }
+  .bench-card { grid-template-rows: auto; }
   .hero .evidence { max-width: 40rem; }
 }
 

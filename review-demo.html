@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="See PassageBench reconcile agreement terms, an amendment, and a missing schedule in a fictional contract.">
+  <meta name="description" content="Trace the amended fee, the payment clock, and the event that starts it in a fictional service renewal.">
   <meta name="theme-color" content="#143338">
-  <title>Contract review demo · PassageBench</title>
+  <title>Contract renewal · PassageBench</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,73 +13,38 @@
   <header class="masthead"><div class="bar wrap">
     <a class="wordmark" href="./"><span class="mark" aria-hidden="true">PB</span>PassageBench</a>
     <nav aria-label="Main navigation">
-      <a href="./">Overview</a><a href="review-demo.html" aria-current="page">Contract review</a>
+      <a href="./">Overview</a>
+      <a href="review-demo.html" aria-current="page">Contract review</a>
+      <a href="partial-release.html">Partial release</a>
       <a href="demo.html">Version comparison</a>
     </nav>
   </div></header>
   <main id="main" class="wrap demo" tabindex="-1">
+
     <section class="demo-intro">
-      <p class="eyebrow">Fictional contract review</p>
-      <h1>An amended price and the same payment trigger.</h1>
-      <p class="lede">The signed amendment sets the price at <strong>$9,500</strong>. Payment is still due within <strong>30 calendar days after written Acceptance</strong>. The record does not include Schedule B, so it does not establish the tests or reviewers.</p>
-      <div class="actions">
-        <a class="button" href="sample/contract-review.md" download>Download the full review</a>
-        <a class="subtle-link" href="sample/contract-provision-map.md" download>Download provision map</a>
-      </div>
+      <p class="eyebrow">Fictional service renewal</p>
+      <h1>What sets the new fee and starts the payment clock?</h1>
+      <p class="lede">The signed renewal sets a <strong>$2,250 monthly fee</strong> and allows <strong>20 calendar days after Acceptance</strong>. The original agreement defines Acceptance as written approval by the customer’s records supervisor after delivery of the reconciliation.</p>
+      <div class="actions"><a class="button" href="#payment">Trace the payment terms</a><a href="sample/service-renewal/review.md" download>Download the review summary</a></div>
     </section>
     <section class="demo-section" aria-labelledby="payment">
-      <div>
-        <p class="eyebrow">Integrated finding</p>
-        <h2 id="payment">The price changes to $9,500. The timing stays tied to Acceptance.</h2>
-        <p class="muted">The amendment changes the amount and preserves the other terms. The payment clause supplies the 30-day period, and the definition supplies the event that starts it.</p>
-      </div>
+      <div><p class="eyebrow">Amount and period</p><h2 id="payment">The signed renewal changes the fee and the number of days.</h2>
+      <p class="muted">Use the renewal for the updated figures. Its express limit also explains why the original definition of Acceptance still matters.</p></div>
       <div class="evidence">
-        <div class="record">
-          <p class="file">price-amendment.txt <span>§ 1 · lines 5–6</span></p>
-          <blockquote class="passage">This amendment replaces the price in Section 2 of the Pilot Agreement with $9,500. All other terms of the Pilot Agreement remain in effect.</blockquote>
-        </div>
-        <div class="record">
-          <p class="file">agreement.md <span>§ 2 · line 12</span></p>
-          <blockquote class="passage">The Customer must pay $8,000 within 30 calendar days after Acceptance.</blockquote>
-        </div>
-        <div class="record">
-          <p class="file">agreement.md <span>§ 1 · line 8</span></p>
-          <blockquote class="passage">“Acceptance” means written confirmation by the Customer after testing.</blockquote>
-        </div>
+        <div class="record"><p class="file"><a href="sample/service-renewal/02-signed-renewal.md">02-signed-renewal.md</a> <span>§ 1</span></p><blockquote class="passage">This amendment replaces the monthly fee and payment period in Section 2 only. The monthly fee is $2,250. Payment is due within 20 calendar days after Acceptance. All other terms remain in effect.</blockquote><p class="tag green">Executed renewal</p></div>
+        <div class="record"><p class="file"><a href="sample/service-renewal/01-master-agreement.md">01-master-agreement.md</a> <span>§ 1</span></p><blockquote class="passage">“Acceptance” means written approval by the customer's records supervisor after delivery of the page-count reconciliation.</blockquote><p class="tag green">Payment trigger</p></div>
       </div>
     </section>
     <section class="demo-section" aria-labelledby="draft-effect">
-      <div><p class="eyebrow">Source status</p><h2 id="draft-effect">A proposal doesn’t change the signed deal.</h2>
-      <p class="muted">The packet contains both a pricing proposal and an executed amendment. The proposal helps explain what was under discussion. The signed amendment is the instrument that changes the amount.</p></div>
+      <div><p class="eyebrow">Other wording in the packet</p><h2 id="draft-effect">The dispatch email and the proposed discount have different roles.</h2>
+      <p class="muted">A dispatch email leaves the approval step open. The discount proposal records a concession still pending countersignature.</p></div>
       <div class="evidence">
-        <div class="record"><p class="file">Pricing proposal</p><p class="passage">Not approved. Do not use its proposed amount or timing to calculate the obligation.</p></div>
-        <div class="record"><p class="file">Executed amendment</p><p class="passage">Use the new price with the original payment terms that remain in effect.</p></div>
+        <div class="record"><p class="file"><a href="sample/service-renewal/02-signed-renewal.md">02-signed-renewal.md</a> <span>§ 2</span></p><blockquote class="passage">A dispatch email from the provider is not Acceptance.</blockquote></div>
+        <div class="record"><p class="file"><a href="sample/service-renewal/03-proposed-discount.txt">03-proposed-discount.txt</a> <span>§ 1</span></p><blockquote class="passage">A sales representative suggested a $2,100 monthly fee and payment on invoice without written approval. This proposed concession is pending countersignature.</blockquote></div>
       </div>
     </section>
-    <section class="demo-section" aria-labelledby="holds">
-      <div>
-        <p class="eyebrow">Open evidence</p>
-        <h2 id="holds">The tests and reviewers still need confirmation.</h2>
-        <p class="muted">The agreement says Schedule B lists the tests and responsible reviewers. It does not supply those details. Obtain the executed schedule before treating the test requirements as established.</p>
-      </div>
-      <div class="evidence">
-        <div class="record">
-          <p class="file">agreement.md <span>§ 2 · line 13</span></p>
-          <blockquote class="passage">Schedule B lists the acceptance tests and responsible reviewers.</blockquote>
-          <p class="tag amber">Schedule B missing</p>
-        </div>
-      </div>
-    </section>
-    <section class="run" aria-labelledby="comparison-example">
-      <div>
-        <h2 id="comparison-example">See the version and attribution stress tests</h2>
-        <p class="muted">The Cedar Relay and Cedar Quay examples cover a misleading filename, a missing appendix, similar instruments, and an unsupported measurement.</p>
-      </div>
-      <a class="button" href="demo.html">Open the comparison demos</a>
-    </section>
+    <section class="run" id="holds"><div><h2>The due date depends on the approval date.</h2><p class="muted">The packet supplies the calculation rule. Find the written approval and its date to calculate the invoice deadline.</p></div><a class="button" href="partial-release.html">See the partial release</a></section>
   </main>
-  <footer class="foot wrap">
-    <span>PassageBench</span><a href="index.html">Workbench overview</a>
-  </footer>
+  <footer class="foot wrap"><span>PassageBench · Fictional walkthrough</span><a href="./">Overview</a></footer>
 </body>
 </html>
