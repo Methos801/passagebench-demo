@@ -17,6 +17,7 @@
       <a href="review-demo.html">Contract review</a>
       <a href="partial-release.html">Partial release</a>
       <a href="demo.html">Version comparison</a>
+      <a href="benchmarks.html">Benchmarks</a>
     </nav>
   </div></header>
 
@@ -64,7 +65,7 @@
       <div class="bench-grid">
         <article class="bench-card">
           <h3>Same model, more correct answers</h3>
-          <p class="muted">Correct answers across three fictional packets using the same Bonsai 27B model.</p>
+          <p class="muted">Earlier paired results across three fictional packets using the same Bonsai 27B model.</p>
           <div class="metric-row"><span>Direct prompt</span><strong>41/43</strong><div class="metric-track" aria-hidden="true"><span class="control" style="width:95.34883720930233%"></span></div></div>
           <div class="metric-row"><span>With PassageBench</span><strong>43/43</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:100%"></span></div></div>
           <p class="bench-detail">The difference came from two declaration classifications. Both arms scored 11/11 on each of the contract and property packets.</p>
@@ -84,6 +85,19 @@
           <p class="bench-detail">In a separate live review of two packets, Ornith answered 9/9 with 11/12 required evidence passages. One answer lacked its supporting grant citation.</p>
         </article>
       </div>
+      <article class="bench-release" aria-labelledby="release-benchmark">
+        <div>
+          <p class="eyebrow">PassageBench 0.3.0</p>
+          <h3 id="release-benchmark">More of the declaration supported by exact citations</h3>
+          <p class="muted">Grouping related questions brings their operative clauses, exceptions, and amendments into the same review. A verified citation identifies the right text in the selected record.</p>
+          <a class="report-link" href="benchmarks.html">Explore the full benchmark results <span aria-hidden="true">→</span></a>
+        </div>
+        <div aria-label="Exact declaration citations matched out of 28 required">
+          <div class="metric-row"><span>Bonsai 2.5 27B</span><strong>16 → 20 / 28</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:71.43%"></span></div></div>
+          <div class="metric-row"><span>Qwen3.6 35B A3B</span><strong>14 → 15 / 28</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:53.57%"></span></div></div>
+          <div class="metric-row"><span>Qwen3.8 27B</span><strong>17 → 24 / 28</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:85.71%"></span></div></div>
+        </div>
+      </article>
       <details class="bench-method">
         <summary>How the comparisons were run</summary>
         <dl>
@@ -130,7 +144,7 @@
   </main>
 
   <footer class="foot wrap">
-    <span>PassageBench</span><a href="LICENSE">MIT License</a>
+    <span>PassageBench 0.3.0</span><a href="LICENSE">MIT License</a>
   </footer>
 </body>
 </html>

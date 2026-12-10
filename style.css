@@ -130,3 +130,34 @@ thead { color: var(--ink); background: #e5f0e9; }
 #notice-recipient .record p { overflow-wrap:anywhere; }
 #main .wrap:has(> #notice-recipient) + .method { padding-top:clamp(1.35rem,3vw,2.4rem); }
 
+
+.bench-release { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:clamp(1.15rem,4vw,3rem); margin-block:1rem; align-items:center; padding:clamp(1.2rem,3vw,2rem); border:1px solid #a8c9b9; border-radius:.65rem; background:#e9f4ed; }
+.bench-release h3 { margin:0; color:var(--ink); line-height:1.2; font-size:clamp(1.33rem,2.5vw,1.9rem); letter-spacing:-.03em; }
+.bench-release .muted { max-width:54ch; margin-top:.65rem; }
+.report-link { display:inline-block; margin-top:.8rem; color:var(--teal); font-weight:700; }
+.report-intro { padding-block:clamp(2.5rem,6vw,4.8rem); background:var(--mast); color:#d7e6e2; }
+.report-intro h1 { color:#f1f9f5; max-width:22ch; }
+.report-intro .eyebrow { color:#9fdfc7; }
+.report-intro .lede { max-width:62ch; }
+.report-section { padding-block:clamp(1.7rem,4vw,3.15rem); border-bottom:1px solid var(--line); }
+.report-section > .muted { max-width:67ch; margin-top:.6rem; }
+.report-section .bench-grid, .report-section .report-table { margin-top:1.2rem; }
+.report-section .bench-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.report-table caption { text-align:left; color:var(--muted); margin-bottom:.5rem; }
+.report-table tbody th { color:var(--ink); font-weight:650; }
+.sum-line { color:var(--muted); font-size:.94rem; margin-top:.9rem; max-width:75ch; }
+.report-method { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem 2rem; margin-top:1.15rem; }
+.report-method dt { color:var(--ink); font-weight:720; }
+.report-method dd { margin-top:.22rem; color:var(--muted); }
+@media (max-width:52rem) {
+  .bench-release, .report-section .bench-grid, .report-method { grid-template-columns:minmax(0,1fr); }
+}
+@media (max-width:37rem) {
+  .report-table { font-size:.84rem; table-layout:fixed; }
+  .report-table th, .report-table td { padding:.45rem .3rem; }
+}
+
+.report-subheading { margin:2.15rem 0 .25rem; color:var(--ink); font-size:clamp(1.25rem,2.2vw,1.7rem); letter-spacing:-.025em; }
+.report-section .fresh-card { display:block; grid-row:auto; }
+.metric-label { margin-top:1rem; color:var(--ink); font-weight:700; }
+.fresh-card .metric-row { margin-top:.45rem; }

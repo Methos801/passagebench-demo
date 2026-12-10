@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Matched document-review results, evidence coverage, and routing benchmarks for PassageBench 0.3.0.">
+  <meta name="theme-color" content="#143338">
+  <title>PassageBench · Benchmarks and methodology</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead"><div class="bar wrap">
+    <a class="wordmark" href="./"><span class="mark" aria-hidden="true">PB</span>PassageBench</a>
+    <nav aria-label="Main navigation">
+      <a href="./">Overview</a>
+      <a href="review-demo.html">Contract review</a>
+      <a href="partial-release.html">Partial release</a>
+      <a href="demo.html">Version comparison</a>
+      <a href="benchmarks.html" aria-current="page">Benchmarks</a>
+    </nav>
+  </div></header>
+  <main id="main" tabindex="-1">
+    <header class="report-intro"><div class="wrap">
+      <p class="eyebrow">PassageBench 0.3.0 · Evaluation</p>
+      <h1>Follow the answer back to the record.</h1>
+      <p class="lede">See what a direct prompt and an evidence-audited review produce from the same fictional records. The comparisons track both the answer and the clauses needed to support it.</p>
+    </div></header>
+
+    <section class="report-section wrap" aria-labelledby="paired-review">
+      <p class="eyebrow">Matched document review</p>
+      <h2 id="paired-review">Same model, same documents</h2>
+      <p class="muted">The 0.3.0 retest used 27 mostly short packets spanning contracts, deeds, version comparisons, governing documents, and readiness. The direct arm received the complete selected text, exact section keys, and a typed response format.</p>
+      <div class="bench-grid">
+        <article class="bench-card fresh-card">
+          <h3>Bonsai 2.5 27B GGUF</h3>
+          <p class="muted">LM Studio on Windows · 27 matched fictional packets</p>
+          <p class="metric-label">Correct answers</p>
+          <div class="metric-row"><span>Direct prompt</span><strong>51/56</strong><div class="metric-track" aria-hidden="true"><span class="control" style="width:91.07%"></span></div></div>
+          <div class="metric-row"><span>With PassageBench</span><strong>49/56</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:87.50%"></span></div></div>
+          <p class="metric-label">Exact citations</p>
+          <div class="metric-row"><span>Direct prompt</span><strong>75/76</strong><div class="metric-track" aria-hidden="true"><span class="control" style="width:98.68%"></span></div></div>
+          <div class="metric-row"><span>With PassageBench</span><strong>65/76</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:85.53%"></span></div></div>
+        </article>
+        <article class="bench-card fresh-card">
+          <h3>Qwen3.8 27B oQ4e MTP</h3>
+          <p class="muted">oMLX on macOS · 27 matched fictional packets</p>
+          <p class="metric-label">Correct answers</p>
+          <div class="metric-row"><span>Direct prompt</span><strong>51/56</strong><div class="metric-track" aria-hidden="true"><span class="control" style="width:91.07%"></span></div></div>
+          <div class="metric-row"><span>With PassageBench</span><strong>52/56</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:92.86%"></span></div></div>
+          <p class="metric-label">Exact citations</p>
+          <div class="metric-row"><span>Direct prompt</span><strong>75/76</strong><div class="metric-track" aria-hidden="true"><span class="control" style="width:98.68%"></span></div></div>
+          <div class="metric-row"><span>With PassageBench</span><strong>71/76</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:93.42%"></span></div></div>
+        </article>
+      </div>
+      <p class="sum-line">Direct prompting found more exact passages on both checkpoints and answered faster on these packets. PassageBench delivered two more fully supported answers with Qwen3.8. Bonsai's direct arm delivered one more fully supported answer.</p>
+      <details class="bench-method">
+        <summary>See fully supported answers, critical errors, and timing</summary>
+        <table class="report-table">
+          <caption>Direct prompt → PassageBench 0.3.0</caption>
+          <thead><tr><th scope="col">Model</th><th scope="col">Fully supported answers</th><th scope="col">Critical wrong answers returned</th><th scope="col">Median packet time</th></tr></thead>
+          <tbody>
+          <tr><th scope="row">Bonsai 2.5 27B GGUF</th><td>50/56 → 49/56</td><td>0 → 1</td><td>5.39 s → 25.72 s</td></tr>
+          <tr><th scope="row">Qwen3.8 27B oQ4e MTP</th><td>50/56 → 52/56</td><td>0 → 0</td><td>2.84 s → 18.31 s</td></tr>
+          </tbody>
+        </table>
+        <p class="sum-line">A fully supported answer is correct and matches every required passage for that question. The direct arm ran beside the archived, device-matched 0.3.0 candidate. Both use the same frozen questions and scoring. Timings describe each run as observed.</p>
+      </details>
+      <h3 class="report-subheading" id="earlier-cohort">Earlier three-packet comparison</h3>
+      <p class="muted">This separate cohort includes a long declaration and uses an earlier PassageBench workflow.</p>
+      <div class="bench-grid">
+        <article class="bench-card">
+          <h3>Earlier 27B comparison · Correct answers</h3>
+          <p class="muted">One declaration, one contract, and one property packet. In both arms, the reviewer used the same Bonsai 27B checkpoint.</p>
+          <div class="metric-row"><span>Direct prompt</span><strong>41/43</strong><div class="metric-track" aria-hidden="true"><span class="control" style="width:95.35%"></span></div></div>
+          <div class="metric-row"><span>With PassageBench</span><strong>43/43</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:100%"></span></div></div>
+          <p class="bench-detail">The two gains came from classifying an exclusive-use balcony and an expressly allocated patio under the controlling instruments.</p>
+        </article>
+        <article class="bench-card">
+          <h3>Earlier 27B comparison · Required passages</h3>
+          <p class="muted">The direct count credits exact words when an unambiguous file locator can be recovered.</p>
+          <div class="metric-row"><span>Direct prompt, locator-normalized</span><strong>52/56</strong><div class="metric-track" aria-hidden="true"><span class="control" style="width:92.86%"></span></div></div>
+          <div class="metric-row"><span>With PassageBench, as delivered</span><strong>53/56</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:94.64%"></span></div></div>
+          <p class="bench-detail">The source check matches the selected file, section, and required words. An unsupported finding can stay open for review.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="report-section wrap" aria-labelledby="release-declaration">
+      <p class="eyebrow">Version comparison</p>
+      <h2 id="release-declaration">A longer declaration review in 0.3.0</h2>
+      <p class="muted">In one fictional 14-record declaration, issue-based batches expose more of the relevant clauses. The audit reads back cited text and can recognize a verified section label.</p>
+      <table class="report-table">
+        <caption>Prior workflow → 0.3.0 · one declaration and 27 frozen holdout packs per model</caption>
+        <thead><tr><th scope="col">Local model</th><th scope="col">Declaration answers</th><th scope="col">Declaration citations</th><th scope="col">Holdout answers</th><th scope="col">Holdout citations</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Bonsai 2.5 27B</th><td>6/21 → 13/21</td><td>16/28 → 20/28</td><td>49/56 → 49/56</td><td>65/76 → 65/76</td></tr>
+          <tr><th scope="row">Qwen3.6 35B A3B</th><td>4/21 → 10/21</td><td>14/28 → 15/28</td><td>51/56 → 50/56</td><td>70/76 → 70/76</td></tr>
+          <tr><th scope="row">Qwen3.8 27B</th><td>5/21 → 13/21</td><td>17/28 → 24/28</td><td>52/56 → 52/56</td><td>71/76 → 71/76</td></tr>
+        </tbody>
+      </table>
+      <p class="sum-line">Bonsai and Qwen3.8 kept every prior scored holdout answer and citation. Qwen3.6 traded two holdout citations for two others and returned one fewer correct holdout answer. Raw responses were saved and independently rechecked.</p>
+    </section>
+
+    <section class="report-section wrap" aria-labelledby="routing-results">
+      <p class="eyebrow">Routing and handoffs</p>
+      <h2 id="routing-results">Choose the review method before reading</h2>
+      <dl class="report-method">
+        <div><dt>9B routing replay</dt><dd>A focused decision gate delivered 43/54 audited answers per repeat, up from 29/54. The replay reused the same saved Qwen3.5 9B reviewer responses. A separate live handoff checked four answers and five citations, all of which passed.</dd></div>
+        <div><dt>Ornith 35B pilot</dt><dd>Rules with a decision model routed five of six requests correctly. Ornith self-routing routed three of six correctly. The runs used different local runtimes. A separate live review delivered 9/9 answers and 11/12 required passages.</dd></div>
+        <div><dt>Artemis routing regression</dt><dd>The revised policy scored 178/188 requests, up from 176/188. The suite's wrong-mode count dropped from two to zero. The governance shortcut sent a question about glazing maintenance and repair costs to the declaration review.</dd></div>
+      </dl>
+    </section>
+
+    <section class="report-section wrap" aria-labelledby="method">
+      <h2 id="method">What the scores count</h2>
+      <dl class="report-method">
+        <div><dt>Correct answer</dt><dd>The response satisfies the expected meaning and requested value type. Conflicting or conditional answers are scored with their own supporting passages.</dd></div>
+        <div><dt>Exact citation</dt><dd>The original source, section, and required wording match on readback. The direct-prompt locator diagnostic credits only a unique verbatim match in an identifiable file.</dd></div>
+        <div><dt>Comparable inputs</dt><dd>Matched runs share a model, document scope, questions, and scoring. The direct prompt receives the original documents. The audited workflow scopes evidence and records unresolved findings.</dd></div>
+        <div><dt>Scope of the results</dt><dd>These are single runs on fictional records. Routing scores measure the entry decision. Answer and citation scores come from the review output. A correct hold can be the appropriate result when evidence is missing.</dd></div>
+      </dl>
+      <a class="report-link" href="benchmark-results.json">Download the aggregate results <span aria-hidden="true">↓</span></a>
+    </section>
+  </main>
+  <footer class="foot wrap"><span>PassageBench 0.3.0</span><a href="LICENSE">MIT License</a></footer>
+</body>
+</html>

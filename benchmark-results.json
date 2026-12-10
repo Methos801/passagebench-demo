@@ -1,0 +1,224 @@
+{
+  "version": "0.3.0",
+  "dataset": "fictional documents",
+  "prior_paired": {
+    "model": "Bonsai 27B",
+    "packs": 3,
+    "questions": 43,
+    "citations": 56,
+    "direct": {
+      "answers": 41,
+      "locator_normalized_citations": 52
+    },
+    "passagebench": {
+      "answers": 43,
+      "exact_citations": 53
+    }
+  },
+  "declaration_and_holdouts": {
+    "declaration_packs": 1,
+    "holdout_packs": 27,
+    "models": [
+      {
+        "model": "Bonsai 2.5 27B",
+        "declaration": {
+          "answers": [
+            6,
+            13
+          ],
+          "citations": [
+            16,
+            20
+          ]
+        },
+        "holdouts": {
+          "answers": [
+            49,
+            49
+          ],
+          "citations": [
+            65,
+            65
+          ]
+        }
+      },
+      {
+        "model": "Qwen3.6 35B A3B",
+        "declaration": {
+          "answers": [
+            4,
+            10
+          ],
+          "citations": [
+            14,
+            15
+          ]
+        },
+        "holdouts": {
+          "answers": [
+            51,
+            50
+          ],
+          "citations": [
+            70,
+            70
+          ]
+        }
+      },
+      {
+        "model": "Qwen3.8 27B",
+        "declaration": {
+          "answers": [
+            5,
+            13
+          ],
+          "citations": [
+            17,
+            24
+          ]
+        },
+        "holdouts": {
+          "answers": [
+            52,
+            52
+          ],
+          "citations": [
+            71,
+            71
+          ]
+        }
+      }
+    ]
+  },
+  "routing": {
+    "qwen9b_replay": {
+      "answers_delivered": [
+        29,
+        43
+      ],
+      "questions_per_repeat": 54
+    },
+    "ornith35b_pilot": {
+      "correct_routes": [
+        3,
+        5
+      ],
+      "requests": 6
+    },
+    "artemis": {
+      "correct_routes": [
+        176,
+        178
+      ],
+      "requests": 188,
+      "wrong_modes": [
+        2,
+        0
+      ]
+    }
+  },
+  "release_paired_short_packs": [
+    {
+      "model": "Bonsai 2.5 27B GGUF",
+      "runtime": "LM Studio on Windows",
+      "context_ceiling": 32768,
+      "packs": 27,
+      "questions": 56,
+      "required_passages": 76,
+      "direct_as_delivered": {
+        "answers": 51,
+        "questions": 56,
+        "exact_required": 75,
+        "required": 76,
+        "critical_escaped": 0,
+        "critical_wrong": 5,
+        "absent": 5,
+        "fully_supported": 50
+      },
+      "direct_with_locator_normalization": {
+        "answers": 51,
+        "questions": 56,
+        "exact_required": 75,
+        "required": 76,
+        "critical_escaped": 0,
+        "critical_wrong": 5,
+        "absent": 5,
+        "fully_supported": 50
+      },
+      "passagebench_0_3_0": {
+        "answers": 49,
+        "questions": 56,
+        "exact_required": 65,
+        "required": 76,
+        "critical_escaped": 1,
+        "critical_wrong": 7,
+        "absent": 6,
+        "fully_supported": 49
+      },
+      "direct_provider_completions": 27,
+      "direct_wall_seconds_median": 5.39,
+      "passagebench_wall_seconds_median": 25.72,
+      "direct_provider_statuses": {
+        "complete": 27
+      },
+      "passagebench_provider_statuses": {
+        "complete": 54
+      },
+      "direct_tokens": {
+        "input_tokens": 13911,
+        "output_tokens": 5607
+      }
+    },
+    {
+      "model": "Qwen3.8 27B oQ4e MTP",
+      "runtime": "oMLX on macOS",
+      "context_ceiling": 226000,
+      "packs": 27,
+      "questions": 56,
+      "required_passages": 76,
+      "direct_as_delivered": {
+        "answers": 51,
+        "questions": 56,
+        "exact_required": 75,
+        "required": 76,
+        "critical_escaped": 0,
+        "critical_wrong": 5,
+        "absent": 5,
+        "fully_supported": 50
+      },
+      "direct_with_locator_normalization": {
+        "answers": 51,
+        "questions": 56,
+        "exact_required": 75,
+        "required": 76,
+        "critical_escaped": 0,
+        "critical_wrong": 5,
+        "absent": 5,
+        "fully_supported": 50
+      },
+      "passagebench_0_3_0": {
+        "answers": 52,
+        "questions": 56,
+        "exact_required": 71,
+        "required": 76,
+        "critical_escaped": 0,
+        "critical_wrong": 4,
+        "absent": 4,
+        "fully_supported": 52
+      },
+      "direct_provider_completions": 27,
+      "direct_wall_seconds_median": 2.84,
+      "passagebench_wall_seconds_median": 18.31,
+      "direct_provider_statuses": {
+        "complete": 27
+      },
+      "passagebench_provider_statuses": {
+        "complete": 54
+      },
+      "direct_tokens": {
+        "input_tokens": 13911,
+        "output_tokens": 5640
+      }
+    }
+  ]
+}
