@@ -1,6 +1,12 @@
 {
   "project": "PassageBench",
-  "version": "0.3.0",
-  "released": "2026-12-10",
-  "scope": "public demos and benchmark methodology"
+  "version": "0.3.1",
+  "author": "Jacob Davis",
+  "released": "2026-12-11",
+  "scope": "Public demos and benchmark methodology",
+  "walkthrough": "lifecycle.html",
+  "results": [
+    "lifecycle-results.json",
+    "benchmark-results.json"
+  ]
 }

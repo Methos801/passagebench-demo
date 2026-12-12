@@ -161,3 +161,38 @@ thead { color: var(--ink); background: #e5f0e9; }
 .report-section .fresh-card { display:block; grid-row:auto; }
 .metric-label { margin-top:1rem; color:var(--ink); font-weight:700; }
 .fresh-card .metric-row { margin-top:.45rem; }
+
+/* Harbor access walkthrough */
+.harbor h1 { max-width: 19ch; font-size: clamp(2.35rem, 4vw, 3.65rem); }
+.harbor .file { line-height: 1.7; }
+.status-draft { margin-left: .75rem; padding: .15rem .45rem; background: #fbf1dc; color: #654612; }
+.quote-frame { margin-block: 1rem; padding: .8rem 1rem; background: #f1f6f4; border-left: .25rem solid #658e86; }
+.quote-frame .passage { margin: .35rem 0; }
+.quote-frame mark { color: #103832; background: #bde8d4; padding: 0 .16rem; }
+.comparison { align-items: center; border-top: 0; border-bottom: 1px solid var(--line); }
+.replay { min-width: 0; margin: 0; padding: 1.25rem; border: 1px solid var(--line); border-radius: .65rem; background: white; }
+.replay legend { font-weight: 700; color: var(--ink); padding-inline: .45rem; }
+.replay input { position: absolute; opacity: 0; }
+.replay label { display: inline-block; padding: .5rem 1rem; cursor: pointer; font-weight: 700; background: #edf4ef; color: var(--teal); border: 2px solid transparent; border-radius: .4rem; }
+.replay input:focus-visible + label { outline: .18rem solid var(--focus); outline-offset: .15rem; }
+.replay input:checked + label { background: var(--teal); color: white; border-color: currentColor; text-decoration: underline; text-underline-offset: .25rem; }
+.verdict { margin-top: 1rem; padding: 1rem; background: #e5f3eb; border-radius: .4rem; }
+.verdict .eyebrow { margin-bottom: .25rem; font-size: .78rem; }
+.prior { background: #fbf1dc; }
+.prior .eyebrow { color: #724911; }
+.time { font: 700 2.3rem/1.2 var(--mono); color: var(--ink); margin: .4rem 0; }
+.time span { font: 600 1rem/1.25 "Segoe UI", system-ui, sans-serif; }
+.constant { margin-top: .85rem; font-size: .94rem; color: var(--muted); }
+@media screen {
+  #old:checked ~ .replay-body .latest, #current:checked ~ .replay-body .prior { display: none; }
+}
+.dates .steps { margin-block: 1.5rem; }
+.dates .steps dt { font-size: 1.15rem; }
+.case-note { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .55rem 1rem; padding-block: 1rem; border-bottom: 1px solid var(--line); }
+.case-note strong { color: var(--ink); }
+.case-note a { font-weight: 700; }
+.harbor-score { font: 700 clamp(2.6rem, 5vw, 4rem)/1.2 var(--mono); letter-spacing: -.06em; color: var(--teal); margin: .5rem 0; }
+@media (max-width: 65rem) {
+  .bar { flex-direction: column; align-items: start; gap: .55rem; }
+  nav { gap: .5rem .9rem; }
+}

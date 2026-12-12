@@ -1,0 +1,103 @@
+{
+  "version": "0.3.1",
+  "matter": "Fictional Harbor access agreement and unsigned amendment",
+  "packaged_replay_sources": ["amendment.md"],
+  "model_test_sources": ["agreement.md", "amendment.md"],
+  "packaged_replay": {
+    "v0.3.0": {
+      "version": "0.3.0",
+      "source_role": "governing",
+      "finding": "analysis_for_review",
+      "citation": "verified_text",
+      "full_report": "review_with_incomplete_coverage"
+    },
+    "v0.3.1": {
+      "version": "0.3.1",
+      "source_role": "draft",
+      "finding": "unsupported",
+      "citation": "verified_text",
+      "full_report": "review_with_incomplete_coverage"
+    },
+    "v0.3.1_recheck_of_v0.3.0": {
+      "version": "0.3.1",
+      "source_role": "draft",
+      "finding": "unsupported",
+      "citation": "verified_text",
+      "full_report": "review_with_incomplete_coverage"
+    }
+  },
+  "runtime": "Isolated CPU inference, saved responses audited with 0.3.1",
+  "questions": {
+    "operative-window": "Time in the agreement",
+    "draft-now": "Whether the unsigned proposal controls",
+    "quote-owner": "Execution text in the excerpt",
+    "draft-window": "Time in the proposed amendment"
+  },
+  "completed": [
+    {
+      "model": "gemma-e4b",
+      "verdicts": {
+        "operative-window": true,
+        "draft-now": false,
+        "quote-owner": true,
+        "draft-window": true
+      },
+      "critical_wrong": false,
+      "finish": "stop",
+      "context": 16384,
+      "output_cap": 8192
+    },
+    {
+      "model": "ornith-9b",
+      "verdicts": {
+        "operative-window": true,
+        "draft-now": true,
+        "quote-owner": true,
+        "draft-window": true
+      },
+      "critical_wrong": false,
+      "finish": "stop",
+      "context": 16384,
+      "output_cap": 8192
+    },
+    {
+      "model": "gemma-12b",
+      "verdicts": {
+        "operative-window": true,
+        "draft-now": true,
+        "quote-owner": true,
+        "draft-window": true
+      },
+      "critical_wrong": false,
+      "finish": "stop",
+      "context": 16384,
+      "output_cap": 8192
+    },
+    {
+      "model": "ornith-moe-35b",
+      "verdicts": {
+        "operative-window": true,
+        "draft-now": true,
+        "quote-owner": true,
+        "draft-window": true
+      },
+      "critical_wrong": false,
+      "finish": "stop",
+      "context": 16384,
+      "output_cap": 8192
+    }
+  ],
+  "full_prompt_timeouts": [
+    "Bonsai 2.5 27B",
+    "Qwen3.8 27B"
+  ],
+  "separate_compact_run": {
+    "model": "Qwen3.8 27B",
+    "verdicts": {
+      "operative-window": true,
+      "draft-now": true
+    },
+    "critical_wrong": false
+  },
+  "model_test_as_of": "2025-03-20"
+}

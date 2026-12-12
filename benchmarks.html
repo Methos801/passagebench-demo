@@ -2,8 +2,9 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="author" content="Jacob Davis">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Matched document-review results, evidence coverage, and routing benchmarks for PassageBench 0.3.0.">
+  <meta name="description" content="Compare execution evidence in 0.3.1 and explore earlier PassageBench results for exact citations, routing and document review.">
   <meta name="theme-color" content="#143338">
   <title>PassageBench · Benchmarks and methodology</title>
   <link rel="stylesheet" href="style.css">
@@ -14,6 +15,7 @@
     <a class="wordmark" href="./"><span class="mark" aria-hidden="true">PB</span>PassageBench</a>
     <nav aria-label="Main navigation">
       <a href="./">Overview</a>
+      <a href="lifecycle.html">Execution status</a>
       <a href="review-demo.html">Contract review</a>
       <a href="partial-release.html">Partial release</a>
       <a href="demo.html">Version comparison</a>
@@ -22,11 +24,38 @@
   </div></header>
   <main id="main" tabindex="-1">
     <header class="report-intro"><div class="wrap">
-      <p class="eyebrow">PassageBench 0.3.0 · Evaluation</p>
+      <p class="eyebrow">PassageBench · Evaluation</p>
       <h1>Follow the answer back to the record.</h1>
-      <p class="lede">See what a direct prompt and an evidence-audited review produce from the same fictional records. The comparisons track both the answer and the clauses needed to support it.</p>
+      <p class="lede">Start with the 0.3.1 execution check or explore the earlier direct-prompt comparisons. Each test uses fictional records and reports its own sample size.</p>
+      <div class="actions"><a class="quiet-link" href="#harbor-results">Execution status</a><a class="quiet-link" href="#paired-review">Direct comparison</a><a class="quiet-link" href="#release-declaration">Declaration</a><a class="quiet-link" href="#routing-results">Routing</a></div>
     </div></header>
 
+    <section class="report-section wrap" aria-labelledby="harbor-results">
+      <p class="eyebrow">0.3.1 · One fictional agreement and one draft</p>
+      <h2 id="harbor-results">Which document was executed?</h2>
+      <p class="muted">The packaged comparison used the amendment alone. Version 0.3.0 treated it as governing. Version 0.3.1 identified it as a draft and withheld the claim that it controlled, including when reopening the older review. The separate model test below supplied both documents.</p>
+      <div class="bench-release">
+        <div>
+          <p class="eyebrow">Expected answers delivered</p>
+          <p class="harbor-score">15/16</p>
+          <p>Four local models answered the same four questions. Gemma E4B left the amendment’s status open. No completed run treated the unsigned amendment as controlling.</p>
+          <a class="report-link" href="lifecycle.html#compare">Inspect the two reviews <span aria-hidden="true">→</span></a>
+        </div>
+        <div>
+          <div class="metric-row"><span>Gemma E4B</span><strong>3/4</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:75%"></span></div></div>
+          <div class="metric-row"><span>Ornith 9B</span><strong>4/4</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:100%"></span></div></div>
+          <div class="metric-row"><span>Gemma 12B</span><strong>4/4</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:100%"></span></div></div>
+          <div class="metric-row"><span>Ornith 35B MoE</span><strong>4/4</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:100%"></span></div></div>
+        </div>
+      </div>
+      <p class="sum-line">The full Bonsai 27B and Qwen3.8 27B prompts timed out on CPU. A shorter Qwen3.8 run answered 2/2. These three attempts are separate from the 16 answers above.</p>
+      <details class="bench-method">
+        <summary>What did the four questions measure?</summary>
+        <p class="muted">For March 20, 2025, the agreement supports 9 a.m. The unsigned draft proposes 11 a.m. The other two checks ask whether the draft controls and what the embedded quotation says. The quotation check looks for the execution wording. The separate draft check tests whether the model applied it incorrectly.</p>
+        <p class="muted">We audited saved local model responses with 0.3.1. Each completed full run used a 16,384-token context and an 8,192-token output allowance. We counted an open answer as a miss. This small regression test cannot establish an overall accuracy rate or a gain over direct prompting.</p>
+        <a class="report-link" href="lifecycle-results.json">View the 0.3.1 results <span aria-hidden="true">↓</span></a>
+      </details>
+    </section>
     <section class="report-section wrap" aria-labelledby="paired-review">
       <p class="eyebrow">Matched document review</p>
       <h2 id="paired-review">Same model, same documents</h2>
@@ -120,9 +149,9 @@
         <div><dt>Comparable inputs</dt><dd>Matched runs share a model, document scope, questions, and scoring. The direct prompt receives the original documents. The audited workflow scopes evidence and records unresolved findings.</dd></div>
         <div><dt>Scope of the results</dt><dd>These are single runs on fictional records. Routing scores measure the entry decision. Answer and citation scores come from the review output. A correct hold can be the appropriate result when evidence is missing.</dd></div>
       </dl>
-      <a class="report-link" href="benchmark-results.json">Download the aggregate results <span aria-hidden="true">↓</span></a>
+      <div class="actions"><a href="lifecycle-results.json">0.3.1 execution checks (JSON)</a><a href="benchmark-results.json">0.3.0 and earlier comparisons (JSON)</a></div>
     </section>
   </main>
-  <footer class="foot wrap"><span>PassageBench 0.3.0</span><a href="LICENSE">MIT License</a></footer>
+  <footer class="foot wrap"><span>PassageBench 0.3.1 · Jacob Davis</span><a href="LICENSE">MIT License</a></footer>
 </body>
 </html>
