@@ -1,6 +1,8 @@
 {
   "version": "0.3.1",
   "matter": "Fictional Harbor access agreement and unsigned amendment",
+  "packaged_replay_sources": ["amendment.md"],
+  "model_test_sources": ["agreement.md", "amendment.md"],
   "packaged_replay": {
     "v0.3.0": {
       "version": "0.3.0",
@@ -97,5 +99,5 @@
     },
     "critical_wrong": false
   },
-  "as_of": "2025-03-20"
+  "model_test_as_of": "2025-03-20"
 }
