@@ -1,0 +1,29 @@
+{
+  "version": "0.3.3",
+  "author": "Jacob Davis",
+  "method": "Matched offline replay of saved structured answers. Internal rule screen developed after generation. No official LAB grade or independent judge.",
+  "dataset": "Adapted from Harvey LAB v1.4.0, 10 fictional matters, 4 questions each",
+  "models": [
+    "Gemma E4B",
+    "Ornith 9B",
+    "Gemma 12B",
+    "Bonsai 27B",
+    "Ornith MoE 35B"
+  ],
+  "responses": 200,
+  "target_matches": 149,
+  "other": 51,
+  "prior_internal_verifier": {
+    "matches_cleared": 109,
+    "other_cleared": 38
+  },
+  "current": {
+    "matches_cleared": 117,
+    "other_cleared": 37
+  },
+  "changes": {
+    "recomputed": 5,
+    "section_references": 3,
+    "wrong_line_held": 1
+  }
+}
