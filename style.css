@@ -196,3 +196,16 @@ thead { color: var(--ink); background: #e5f0e9; }
   .bar { flex-direction: column; align-items: start; gap: .55rem; }
   nav { gap: .5rem .9rem; }
 }
+
+:root{--mast:#132540;--ink:#16263c;--body:#384a62;--paper:#faf9f5;--line:#d8dde4;--muted:#506079;--teal:#224ed3;--mint:#dbe6ff}
+.masthead{background:var(--paper);border-color:var(--line)}
+.masthead .wordmark,.masthead nav a{color:var(--ink)}
+.masthead nav a[aria-current],.masthead nav a:hover,.masthead .wordmark svg{color:var(--teal);border-color:var(--teal);background:transparent}
+.masthead :focus-visible{outline-color:#224ed3}
+.wordmark{font-size:1.38rem;letter-spacing:-.04em}
+h1,h2,.bench-card h3,.bench-release h3{font-family:Georgia,serif;letter-spacing:-.035em;font-weight:400}
+.eyebrow{font-family:Consolas,monospace;font-size:.78rem;letter-spacing:.1em}
+.report-intro .eyebrow,.hero .intro .eyebrow{color:#b4ccff}
+.bench-release{background:#edf3ff;border-color:#c8d6ee}
+.metric-track .candidate{background:#224ed3}
+.demo-intro .button,.demo-section .button{background:#224ed3;color:white}

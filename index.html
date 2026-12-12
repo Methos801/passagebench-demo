@@ -1,156 +1,38 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="author" content="Jacob Davis">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Review contracts, deeds, governing documents and procedures. Trace how clauses work together and verify the source evidence.">
-  <meta name="theme-color" content="#143338">
-  <title>PassageBench · Document review with a source trail</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="masthead"><div class="bar wrap">
-    <a class="wordmark" href="./"><span class="mark" aria-hidden="true">PB</span>PassageBench</a>
-    <nav aria-label="Main navigation">
-      <a href="./" aria-current="page">Overview</a>
-      <a href="lifecycle.html">Execution status</a>
-      <a href="review-demo.html">Contract review</a>
-      <a href="partial-release.html">Partial release</a>
-      <a href="demo.html">Version comparison</a>
-      <a href="benchmarks.html">Benchmarks</a>
-    </nav>
-  </div></header>
-
-  <main id="main" tabindex="-1">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-grid wrap">
-      <div class="intro">
-        <p class="eyebrow">Local document review · By Jacob Davis</p>
-        <h1 id="hero-title">See how provisions work together.</h1>
-        <p class="lede">PassageBench traces a finding through the definitions, amendments, and exceptions that shape it. The review keeps exact quotations and open questions visible. It also separates what a source says from what the model says it means.</p>
-        <div class="actions">
-          <a class="button" href="lifecycle.html">Examine the unsigned draft</a>
-          <a class="quiet-link" href="review-demo.html">Explore the contract</a>
-          <a class="quiet-link" href="#benchmarks">See the benchmarks</a>
-        </div>
-        <p class="hero-note">Every example uses fictional records. Open a source to check the wording for yourself.</p>
-      </div>
-      <article class="evidence" aria-label="Example from a fictional review">
-        <header>
-          <p class="eyebrow">Fictional Millstone contract</p>
-          <h2>What does the customer owe, and when?</h2>
-        </header>
-        <p class="finding">The renewal sets the fee at $2,250. Payment is due within 20 calendar days after Acceptance.</p>
-        <div class="record">
-          <p class="file">02-signed-renewal.md <span>§ 1 · Renewal charges</span></p>
-          <p class="passage">“The monthly fee is <strong>$2,250.</strong> Payment is due within 20 calendar days after Acceptance.”</p>
-          <p class="tag green">Price amended</p>
-        </div>
-        <div class="record">
-          <p class="file">01-master-agreement.md <span>§ 1 · Acceptance</span></p>
-          <p class="passage">“Acceptance” means written approval by the customer's records supervisor after delivery of the page-count reconciliation.</p>
-          <p class="tag green">Payment trigger retained</p>
-        </div>
-        <div class="record bottom">The approval date remains open. It starts the payment clock.</div>
-      </article>
-      </div>
-    </section>
-
-    <aside class="case-note wrap" aria-label="New in version 0.3.3">
-      <p><strong>New in 0.3.3</strong> · Does Section 2 really require two copies?</p>
-      <a href="benchmarks.html#numeric">Check the numbers <span aria-hidden="true">→</span></a>
-    </aside>
-    <section class="bench wrap" id="benchmarks" aria-labelledby="bench-heading">
-      <header class="bench-intro">
-        <p class="eyebrow">Local evaluations · Fictional records</p>
-        <h2 id="bench-heading">What changed when we added PassageBench?</h2>
-        <p class="muted">These earlier results measure different parts of the workflow. On 27 shorter packets, direct prompting was faster and found more exact passages on both models. <a href="benchmarks.html#paired-review">See the full comparison.</a></p>
-      </header>
-      <div class="bench-grid">
-        <article class="bench-card">
-          <h3>Two more answers on three packets</h3>
-          <p class="muted">Earlier paired results across three fictional packets using the same Bonsai 27B model.</p>
-          <div class="metric-row"><span>Direct prompt</span><strong>41/43</strong><div class="metric-track" aria-hidden="true"><span class="control" style="width:95.34883720930233%"></span></div></div>
-          <div class="metric-row"><span>With PassageBench</span><strong>43/43</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:100%"></span></div></div>
-          <p class="bench-detail">The difference came from two declaration classifications. Both arms scored 11/11 on each of the contract and property packets.</p>
-        </article>
-        <article class="bench-card">
-          <h3>More 9B reviews start in the right mode</h3>
-          <p class="muted">Audited answers delivered per repeat, using the same recorded Qwen3.5 9B replies.</p>
-          <div class="metric-row"><span>Rules only</span><strong>29/54</strong><div class="metric-track" aria-hidden="true"><span class="control" style="width:53.7037037037037%"></span></div></div>
-          <div class="metric-row"><span>Rules + decision model</span><strong>43/54</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:79.62962962962963%"></span></div></div>
-          <p class="bench-detail">Correct routing rose from 6 to 8 of 11 review requests. A separate live handoff answered 4/4 questions with 5/5 evidence checks.</p>
-        </article>
-        <article class="bench-card">
-          <h3>Route first, then call Ornith</h3>
-          <p class="muted">Correct route decisions across six requests in a small Ornith 35B routing pilot.</p>
-          <div class="metric-row"><span>Ornith self-routing (Mac)</span><strong>3/6</strong><div class="metric-track" aria-hidden="true"><span class="control" style="width:50%"></span></div></div>
-          <div class="metric-row"><span>Rules + Kev (Windows)</span><strong>5/6</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:83.33333333333333%"></span></div></div>
-          <p class="bench-detail">In a separate live review of two packets, Ornith answered 9/9 with 11/12 required evidence passages. One answer lacked its supporting grant citation.</p>
-        </article>
-      </div>
-      <article class="bench-release" aria-labelledby="release-benchmark">
-        <div>
-          <p class="eyebrow">PassageBench 0.3.0</p>
-          <h3 id="release-benchmark">More of the declaration supported by exact citations</h3>
-          <p class="muted">Grouping related questions brings their operative clauses, exceptions, and amendments into the same review. A verified citation identifies the right text in the selected record.</p>
-          <a class="report-link" href="benchmarks.html">Explore the full benchmark results <span aria-hidden="true">→</span></a>
-        </div>
-        <div aria-label="Exact declaration citations matched out of 28 required">
-          <div class="metric-row"><span>Bonsai 2.5 27B</span><strong>16 → 20 / 28</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:71.43%"></span></div></div>
-          <div class="metric-row"><span>Qwen3.6 35B A3B</span><strong>14 → 15 / 28</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:53.57%"></span></div></div>
-          <div class="metric-row"><span>Qwen3.8 27B</span><strong>17 → 24 / 28</strong><div class="metric-track" aria-hidden="true"><span class="candidate" style="width:85.71%"></span></div></div>
-        </div>
-      </article>
-      <details class="bench-method">
-        <summary>How the comparisons were run</summary>
-        <dl>
-          <div><dt>27B paired review</dt><dd>One earlier run per arm across three frozen packs, with common scope, questions and scoring. The direct arm received the original documents. PassageBench also supplied its source ledger and classification checks. Readback resolved 53/56 required citations as returned with PassageBench. The direct arm used unresolvable locators as returned, with 52/56 passages recoverable after unambiguous path repair. The direct arm took 288 seconds in total, compared with 306 seconds with PassageBench in this run.</dd></div>
-          <div><dt>9B routing replay</dt><dd>Eleven review requests and five control requests were run twice. The graph counts audited answers delivered on the review requests, with the saved reviewer replies held fixed. More correct routes delivered more of those answers. A fresh version-comparison run separately checked the full handoff.</dd></div>
-          <div><dt>Ornith pilot</dt><dd>The routing comparison used six identical request and selection pairs across two local runtimes. Kev is the decision model in the rules-first workflow. The live pilot used Ornith 1.5 35B A3B MLX on a MacBook through oMLX. One packet used the decision model first and the other took a clear rules shortcut. This pilot measures handoff feasibility and leaves the quality effect of the gate on Ornith’s answers open.</dd></div>
-        </dl>
-      </details>
-    </section>
-
-    <div class="wrap">
-    <section class="demo-section" id="notice-recipient" aria-labelledby="notice-heading">
-      <div>
-        <p class="eyebrow">Evaluating a model’s reading</p>
-        <h2 id="notice-heading">The quote is right. The answer is not.</h2>
-        <p class="muted">A workplace policy names two people in the same sentence. The reviewer needs to know who should receive the notice. A check for matching words alone can accept the sender instead.</p>
-        <p class="muted"><strong>What the test showed:</strong> The direct arm received the complete source texts; the Workbench arm received the same texts with role and cross-reference pointers. Both arms of a small paired comparison scored 46/48 answers and found 64/64 required passages. PassageBench flagged two recipient errors in its arm and left those checks open. It did not improve the raw answer score.</p>
-      </div>
-      <article class="evidence" aria-label="Notice recipient test">
-        <header><p class="eyebrow">Fictional policy · recorded test</p><h2>Who gets the safety notice?</h2></header>
-        <div class="record"><p class="file">playbook.txt <span>§ 2 · lines 7–8</span></p>
-          <blockquote class="passage">The shift lead must notify the duty manager immediately if a complaint alleges a safety incident.</blockquote></div>
-        <div class="record"><p><strong>Model’s answer:</strong> Shift lead.</p><p><strong>What the policy says:</strong> The shift lead sends it; the duty manager receives it.</p></div>
-        <div class="record bottom">Exact quotation verified. Recipient unsupported; the question stays open.</div>
-      </article>
-    </section>
-    </div>
-    <section class="method wrap" aria-labelledby="method-heading">
-      <h2 id="method-heading">From selected files to a review you can audit</h2>
-      <dl class="steps">
-        <div><dt>Route the request</dt><dd>Choose a review method and confirm the source selection before opening the documents.</dd></div>
-        <div><dt>Read across documents</dt><dd>Trace how a condition, exception, or later amendment changes the practical result.</dd></div>
-        <div><dt>Verify and hand off</dt><dd>Read back exact citations and carry open questions into Markdown and JSON.</dd></div>
-      </dl>
-    </section>
-
-    <section class="run wrap" aria-labelledby="run-heading">
-      <div>
-        <h2 id="run-heading">Can a drawing settle the question?</h2>
-        <p class="muted">The Cedar Quay review follows similar instruments and an unadopted draft, then checks what the supplied record can establish about an alleged measurement.</p>
-      </div>
-      <a class="button" href="demo.html#stress">See the false-premise audit</a>
-    </section>
-  </main>
-
-  <footer class="foot wrap">
-    <span>PassageBench 0.3.3 · Jacob Davis</span><a href="LICENSE">MIT License</a>
-  </footer>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PassageBench · Evidence for document review</title><meta name="author" content="Jacob Davis"><link rel="stylesheet" href="editorial.css"></head>
+<body><a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="./index.html"><svg width="36" height="37" viewBox="0 0 36 37" aria-hidden="true"><path fill="currentColor" d="M1 6l14 5v25L1 30zM19 11l16-6v25l-16 6zM5 1l12 4 13-5v4L17 9 5 5z"/><path stroke="white" stroke-width="2" d="M23 16l8-3m-8 8l8-3m-8 8l5-2"/></svg>PassageBench</a>
+<nav><a href="#cases">Case files</a><a href="#benchmarks">Benchmarks</a><a href="#method">Method</a></nav><a class="repo" href="https://github.com/Methos801/passagebench-demo">GitHub ↗</a></div></header>
+<main id="main">
+<section class="hero"><div class="wrap grid">
+<div class="copy"><div class="kicker">Local document review</div>
+<h1>Check the answer.<br><em>See the evidence.</em></h1>
+<p>PassageBench checks AI answers against the documents you select. Follow a claim to the exact wording, compare versions and see what the record leaves open.</p>
+<div class="actions"><a class="primary" href="lifecycle.html#compare">Explore the review <span>→</span></a><a class="textlink" href="#benchmarks">View results ↓</a></div>
+<div class="credit">By Jacob Davis <i></i> Version 0.3.3</div></div>
+<div class="stage"><div class="switch" role="group" aria-label="Harbor source"><button aria-pressed="true" data-doc="draft">Amendment</button><button aria-pressed="false" data-doc="signed">Agreement</button></div>
+<div class="stack"><div class="sheet" aria-live="polite">
+<div class="doc" id="draft"><div class="folio">Harbor access &nbsp; / &nbsp; 02</div>
+<h3>Proposed amendment</h3><div class="stamp">Unsigned</div>
+<div class="extract"><small>Excerpt from the earlier agreement</small>
+Status: <mark>Executed</mark><br><span>Effective: 2023-04-03</span></div>
+<p>The proposed pickup window is <b>11:00.</b></p>
+<div class="audit"><strong>Pickup stays at 09:00</strong><div>“Executed” belongs to the earlier agreement. The unsigned draft proposes a new time.</div></div></div>
+<div class="doc" id="signed" hidden><div class="folio">Harbor access &nbsp; / &nbsp; 01</div><h3>Access agreement</h3><div class="stamp ok">Executed</div>
+<div class="extract"><small>Section 2 · Access period</small>The approved pickup window is <mark>09:00.</mark><br><span>Effective: 2025-03-01</span></div>
+<p>Execution date: <b>2025-02-24</b></p>
+<div class="audit"><strong>The approved time is 09:00</strong><div>The draft quotes a different effective date. Check the signed agreement for its own dates.</div></div></div>
+</div></div><div class="caption">Fictional record &nbsp; · &nbsp; <a id="source" href="sample/harbor/amendment.md">Open source file ↗</a></div></div>
+</div></section>
+<section id="cases" class="wrap block"><div class="kicker">The case files</div><div class="title"><h2>Three ways a review can go wrong</h2><span>01 — 03</span></div>
+<div class="cards">
+<a class="case" href="review-demo.html"><div class="casehead"><svg viewBox="0 0 96 88" aria-hidden="true"><path d="M12 15h46v61H12z M23 24h23m-23 10h25m-25 10h20m-20 10h13 M45 64l5-13 27-27 8 8-27 27z M71 30l8 8 M45 64l13-5-8-8z M62 67h21"/></svg><span>01 / Contract renewal</span></div><h3>When does payment start?</h3><p>The renewal sets the fee. The original contract defines the event that starts the 20-day clock.</p><b>Open case <span>↗</span></b></a><a class="case" href="partial-release.html"><div class="casehead"><svg viewBox="0 0 96 88" aria-hidden="true"><path d="M12 70L39 9h49L63 70z M32 70L57 9 M43 70L68 9 M15 62h50 M20 51h13 M30 29h13 M52 51h17 M62 29h17 M71 42l13 13m0-13L71 55 M12 80h51"/></svg><span>02 / Access rights</span></div><h3>Which lane stays open?</h3><p>A signed release covers East Lane. Trace the surviving West Lane right and its revised hours.</p><b>Open case <span>↗</span></b></a><a class="case" href="demo.html#stress"><div class="casehead"><svg viewBox="0 0 96 88" aria-hidden="true"><path d="M9 16l25-6 26 7 26-7v59l-26 7-26-7-25 6z M34 10v59 M60 17v59 M9 50l25-15 26 8 26-15 M17 30l12-4 M67 57l12-4 M41 56l12 3 M41 61l12 3"/></svg><span>03 / Property records</span></div><h3>Can a drawing prove the claim?</h3><p>A drawing suggests a measurement. Check the record for evidence that anyone adopted it.</p><b>Open case <span>↗</span></b></a>
+</div></section>
+<section class="dark" id="benchmarks"><div class="wrap block"><div class="kicker">Benchmarks</div><h2>What changed under review?</h2>
+<div class="tabs" role="group" aria-label="Choose a benchmark"><button data-chart="0" aria-pressed="true">Numeric evidence</button><button data-chart="1" aria-pressed="false">9B routing</button><button data-chart="2" aria-pressed="false">Ornith 35B</button><button data-chart="3" aria-pressed="false">Bonsai 27B</button></div>
+<div class="chart" aria-live="polite"><div><h3 id="heading"></h3><p id="summary"></p></div><div id="bars"></div></div>
+<div class="notes"><p id="limit"></p><a id="details" href="benchmarks.html">Read the methodology ↗</a></div></div></section>
+<section class="wrap block" id="method"><div class="kicker">Method</div><h2>From a question to a review</h2><div class="steps"><div><h3>01 &nbsp; Select the record</h3><p>Choose the documents and the question. PassageBench maps the relevant sections and their references.</p></div><div><h3>02 &nbsp; Trace the claim</h3><p>Compare the source wording with amendments, definitions and exceptions. Keep drafts distinct from approved terms.</p></div><div><h3>03 &nbsp; Check the handoff</h3><p>Inspect exact passages and unresolved issues in Markdown or JSON. A human reviewer makes the final call.</p></div></div>
+<details id="notice-recipient"><summary>Why can an exact quote still give the wrong answer?</summary><blockquote>“The shift lead must notify the duty manager immediately if a complaint alleges a safety incident.”</blockquote><p>The shift lead sends the notice. The duty manager receives it. In a paired policy test, both approaches scored 46/48. PassageBench flagged two recipient errors in its own answers and left them open.</p></details></section>
+</main><footer><div class="wrap bar"><strong>PassageBench · Jacob Davis</strong><span>Fictional records · Static demonstration</span><a href="LICENSE">MIT License ↗</a></div></footer>
+<script src="editorial.js"></script></body></html>
