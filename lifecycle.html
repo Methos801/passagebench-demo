@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="author" content="Jacob Davis">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Trace an execution label quoted inside an unsigned amendment. Compare two recorded PassageBench reviews of the same fictional documents.">
+  <meta name="theme-color" content="#143338">
+  <title>Who signed what? · PassageBench</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead"><div class="bar wrap">
+    <a class="wordmark" href="./"><span class="mark" aria-hidden="true">PB</span>PassageBench</a>
+    <nav aria-label="Main navigation">
+      <a href="./">Overview</a>
+      <a href="lifecycle.html" aria-current="page">Execution status</a>
+      <a href="review-demo.html">Contract review</a>
+      <a href="partial-release.html">Partial release</a>
+      <a href="demo.html">Version comparison</a>
+      <a href="benchmarks.html">Benchmarks</a>
+    </nav>
+  </div></header>
+  <main id="main" tabindex="-1">
+    <section class="hero harbor" aria-labelledby="title">
+      <div class="hero-grid wrap">
+        <div class="intro">
+          <p class="eyebrow">Fictional case · Harbor access</p>
+          <h1 id="title">When an exact quotation gives the wrong answer</h1>
+          <p class="lede">An agreement marked “Executed” sets pickup at 9 a.m. An unsigned amendment proposes 11 a.m. Both files contain the word “Executed.” Which pickup time does the record support?</p>
+          <div class="actions"><a class="button" href="#compare">Compare the reviews <span aria-hidden="true">↓</span></a><a class="quiet-link" href="#dates">Trace the dates</a></div>
+        </div>
+        <article class="evidence" aria-label="Annotated amendment">
+          <header><p class="eyebrow">Source 02 · Amendment</p><h2>Harbor access amendment</h2></header>
+          <div class="record">
+            <p class="file">Line 3 <strong class="status-draft">Unsigned</strong></p>
+            <div class="quote-frame">
+              <p class="file">Excerpt from the earlier agreement:</p>
+              <blockquote class="passage">Status: <mark>Executed</mark><br>Effective: 2023-04-03</blockquote>
+              <p class="file">End excerpt</p>
+            </div>
+            <p class="file">Current wording</p>
+            <p class="passage">The proposed pickup window is <strong>11:00.</strong></p>
+          </div>
+          <div class="record bottom">“Executed” describes the earlier agreement.</div>
+        </article>
+      </div>
+    </section>
+    <div class="wrap">
+      <section class="demo-section comparison" id="compare" aria-labelledby="review-title">
+        <div>
+          <p class="eyebrow">Review as of March 20, 2025</p>
+          <h2 id="review-title">Did the pickup time change?</h2>
+          <p class="muted">Switch between the two packaged versions. Each verified the same copied text. The difference is which document received credit for execution.</p>
+          <p class="muted">Reopening the saved 0.3.0 review in 0.3.1 produced the same correction. The full review still flagged incomplete coverage.</p>
+          <div class="actions"><a href="sample/harbor/agreement.md">Read the agreement</a><a href="sample/harbor/amendment.md">Read the amendment</a></div>
+        </div>
+        <fieldset class="replay">
+          <legend>Choose a recorded review</legend>
+          <input type="radio" id="old" name="version"><label for="old">0.3.0</label>
+          <input type="radio" id="current" name="version" checked><label for="current">0.3.1</label>
+          <div class="replay-body">
+            <div class="verdict prior">
+              <p class="eyebrow">0.3.0 · Incorrect attribution</p>
+              <p class="time">11:00 <span>proposed</span></p>
+              <p>The earlier review treated the amendment as governing. It passed the proposed change through for analysis.</p>
+            </div>
+            <div class="verdict latest">
+              <p class="eyebrow">0.3.1 · Draft identified</p>
+              <p class="time">09:00 <span>supported</span></p>
+              <p>The agreement supports 9 a.m. The review kept the draft’s 11 a.m. proposal visible and withheld the claim that it controls.</p>
+            </div>
+            <p class="constant">Both versions verified the exact words “Status: Executed.”</p>
+          </div>
+        </fieldset>
+      </section>
+      <section class="report-section dates" id="dates" aria-labelledby="date-title">
+        <p class="eyebrow">Source 01 · Executed agreement</p>
+        <h2 id="date-title">One agreement, three dates</h2>
+        <dl class="steps">
+          <div><dt>February 20, 2025</dt><dd>Document date</dd></div>
+          <div><dt>February 24, 2025</dt><dd>Stated execution date</dd></div>
+          <div><dt>March 1, 2025</dt><dd>Stated effective date</dd></div>
+        </dl>
+        <p class="muted">The excerpt gives a different date in 2023. That discrepancy deserves review. The excerpt cannot establish when the amendment took effect.</p>
+        <details class="bench-method">
+          <summary>What if the signature date is missing?</summary>
+          <p class="muted">An instrument can state that it was executed without saying when. PassageBench keeps that evidence. If conflicting dates, retroactive terms or unmet conditions could change the answer for a particular day, it leaves the timing question open. A reviewer must verify signatures and legal effect independently.</p>
+        </details>
+      </section>
+      <section class="run" aria-labelledby="checks">
+        <div><h2 id="checks">How did local models handle the draft?</h2><p class="muted">Four models completed the same four questions. One left the draft’s status open.</p></div>
+        <a class="button" href="benchmarks.html#harbor-results">See the results <span aria-hidden="true">→</span></a>
+      </section>
+    </div>
+  </main>
+  <footer class="foot wrap"><span>PassageBench 0.3.1 · Jacob Davis</span><a href="LICENSE">MIT License</a></footer>
+</body>
+</html>
