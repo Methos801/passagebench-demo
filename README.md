@@ -1,6 +1,8 @@
-# PassageBench 0.3.1
+# PassageBench 0.3.3
 
 **By Jacob Davis** · [Open the demonstration](https://methos801.github.io/passagebench-demo/)
+
+[Numeric verification in 0.3.3](https://methos801.github.io/passagebench-demo/benchmarks.html#numeric) separates section numbers from quantities. The [saved-answer replay](numeric-results.json) compares two verifier versions on 200 responses.
 
 An agreement sets pickup at 9 a.m. An unsigned amendment proposes 11 a.m. Both contain the word “Executed.” [Compare the two recorded reviews](https://methos801.github.io/passagebench-demo/lifecycle.html#compare) to see why the location of that word matters.
 
